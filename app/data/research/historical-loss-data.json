@@ -1,0 +1,98 @@
+{
+ "slug": "historical-loss-data",
+ "date": "Nov 27, 2026",
+ "thumbnail": {
+  "src": "/research/historical-loss-data/cover.png",
+  "width": 1280,
+  "height": 803
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "In 2015, a loan officer could approve almost any reasonable mortgage and sleep well. If the borrower lost a job, the house would sell for more than the loan. The bank got its money back, and the loss never showed up in the data."
+  },
+  {
+   "t": "p",
+   "html": "That is how a decade of easy markets turns into a decade of misleading history. The losses were not avoided. They were sold away."
+  },
+  {
+   "t": "p",
+   "html": "Most lenders estimate future losses by studying past ones, and CECL reserves usually start there. But a history written in fair weather is a poor guide to storms. It is like a sailor who learned the sea only in summer."
+  },
+  {
+   "t": "h2",
+   "html": "Measuring the weather"
+  },
+  {
+   "t": "p",
+   "html": "UFA's National Default Risk Index measures that weather. It holds the loan itself fixed, a borrower with a 720 credit score who puts 20 percent down, and asks how much risk the economy adds when the loan is made. A score of 100 equals the average for loans made in the 1990s."
+  },
+  {
+   "t": "p",
+   "html": "After the financial crisis, the index fell below 100 around 2011 and stayed there for about twelve years. At its low, in 2020 and 2021, it reached about 27. A loan made then faced about a quarter of normal economic risk."
+  },
+  {
+   "t": "p",
+   "html": "The reason is simple. Mortgage rates sat near record lows, and house prices rose year after year. A borrower who stumbled had an exit: sell, repay and walk away whole. Many lenders have little reliable data from before 2010, so their models learned from exactly these years."
+  },
+  {
+   "t": "h2",
+   "html": "The exit is closing"
+  },
+  {
+   "t": "p",
+   "html": "From 2021 to 2023, the index climbed from about 27 back to 100. It nearly quadrupled in two years, the fastest rise in its 36-year history. The run-up before 2007 took three years just to double."
+  },
+  {
+   "t": "p",
+   "html": "Why so fast? Mortgage rates more than doubled, while house prices stopped outpacing inflation. Buyers had to stretch further, and the equity cushion that let earlier borrowers sell their way out stopped growing. The exit that made the 2010s so safe began to close."
+  },
+  {
+   "t": "p",
+   "html": "After holding near 100 through 2025, the index has turned up again. Mortgage rates have risen almost a full point since July, and the index now stands at 127 on a three-month average (138 for the most recent month). A loan made today with a 720 score and 20 percent down carries more than four times the economic risk of the same loan made in 2021."
+  },
+  {
+   "t": "h2",
+   "html": "Not 2008, but not 2021 either"
+  },
+  {
+   "t": "p",
+   "html": "This is not a forecast of another crisis. The index peaked at 222 in 2007, and today it is 126. Because it holds the loan fixed, it says nothing about loose lending, and today's borrowers are generally stronger than those of 2006. What has changed is the setting. It has moved from the kindest in a generation to above average in a few short years."
+  },
+  {
+   "t": "p",
+   "html": "The national number also hides wide local differences. Some markets have already seen prices fall, while others keep rising. The exit is closing faster in some places than in others."
+  },
+  {
+   "t": "h2",
+   "html": "A forecast for the new weather"
+  },
+  {
+   "t": "p",
+   "html": "A reserve model built on the 2010s learned two lessons: defaults are rare, and losses are small. Both came from an economy that no longer exists. Each year's loans are a separate bet, made in their own weather, and lenders need to know where the weather is worst."
+  },
+  {
+   "t": "p",
+   "html": "That is what ForeScore measures: the risk the economy adds to a loan, for every ZIP code and every month of origination. A model that learned in fair weather needs a forecast."
+  },
+  {
+   "t": "img",
+   "src": "/research/historical-loss-data/figure-1.png",
+   "width": 1344,
+   "height": 792,
+   "alt": ""
+  },
+  {
+   "t": "caption",
+   "html": "Source: University Financial Associates"
+  },
+  {
+   "t": "p",
+   "html": "<em>Want to see what this means for your portfolio? Engagements begin with a methodology briefing and a sample analysis.</em>"
+  },
+  {
+   "t": "p",
+   "html": "https://calendly.com/capozza-ufanet/30min?month=2026-12"
+  }
+ ]
+}

@@ -30,7 +30,6 @@ export type Solution = {
 };
 
 const blog = "https://ufanet.com/blog";
-const research = "https://ufanet.com/research";
 
 export const solutions: Solution[] = [
   {
@@ -104,7 +103,7 @@ export const solutions: Solution[] = [
       {
         title: "Your Loss History Comes From the Safest Decade on Record",
         body: "Historical mortgage loss data may underestimate future credit risk as deteriorating economic conditions expose vulnerabilities masked by exceptionally favorable markets.",
-        href: research,
+        href: "/research/historical-loss-data",
       },
     ],
     close: {
@@ -353,7 +352,7 @@ export const solutions: Solution[] = [
       {
         title: "Your Loss History Comes From the Safest Decade on Record",
         body: "Historical mortgage loss data may underestimate future credit risk as deteriorating economic conditions expose vulnerabilities masked by exceptionally favorable markets.",
-        href: research,
+        href: "/research/historical-loss-data",
       },
     ],
     close: {
@@ -509,13 +508,13 @@ export const solutions: Solution[] = [
       finding:
         "UFA’s peer-reviewed study decomposed the 2008 mortgage crisis into underwriting quality and economic conditions, and how each contributed independently to the collapse.",
       source: "Deconstructing a Mortgage Meltdown",
-      href: research,
+      href: "/research/deconstructing-a-mortgage-meltdown",
     },
     insights: [
       {
         title: "Toward a Unified Theory of Real Estate Pricing",
         body: "Price models say prices revert to fundamental value but rarely define it. This paper draws on urban economics to supply that anchor.",
-        href: research,
+        href: "/research/unified-theory-of-real-estate-pricing",
       },
       {
         title: "Diversified is Not the Same as Safe",

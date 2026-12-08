@@ -30,6 +30,10 @@ const container = "mx-auto max-w-[1120px] px-5 sm:px-8";
 const section = `${container} py-20 sm:py-28 lg:py-32`;
 const heading = "font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl";
 
+function external(href: string) {
+  return href.startsWith("http");
+}
+
 function Arrow() {
   return (
     <span aria-hidden="true" className="transition-transform group-hover/cta:translate-x-1">
@@ -204,14 +208,13 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
               Source: {solution.evidence.source}
             </p>
             <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-sm">
-              <a
+              <Link
                 href={solution.evidence.href}
-                target="_blank"
-                rel="noreferrer"
+                target={external(solution.evidence.href) ? "_blank" : undefined}
                 className="underline decoration-line underline-offset-4 hover:decoration-foreground"
               >
                 Read the study →
-              </a>
+              </Link>
               <Link href="/research" className="underline decoration-line underline-offset-4 hover:decoration-foreground">
                 Our research record →
               </Link>
@@ -226,18 +229,17 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
           <ul className="mt-10 grid gap-4 md:grid-cols-2">
             {solution.insights.map((insight) => (
               <li key={insight.title}>
-                <a
+                <Link
                   href={insight.href}
-                  target="_blank"
-                  rel="noreferrer"
+                  target={external(insight.href) ? "_blank" : undefined}
                   className="group flex h-full flex-col border border-line p-7 transition-colors hover:border-foreground sm:p-8"
                 >
                   <h3 className="font-serif text-2xl leading-snug text-balance">{insight.title}</h3>
                   <p className="mt-4 flex-1 text-base leading-7 text-muted">{insight.body}</p>
                   <span className="mt-8 text-sm underline decoration-line underline-offset-4 group-hover:decoration-foreground">
-                    Read on ufanet.com →
+                    {external(insight.href) ? "Read on ufanet.com →" : "Read the research →"}
                   </span>
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
