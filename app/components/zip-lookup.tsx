@@ -125,7 +125,7 @@ export function ZipLookup() {
         </div>
         <button
           type="submit"
-          className="inline-flex h-12 w-full items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-[#2a3038] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground lg:w-auto"
+          className="inline-flex h-12 w-full items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground lg:w-auto"
         >
           Look up
         </button>
@@ -160,7 +160,7 @@ export function ZipLookup() {
           </ul>
           <Link
             href={contactHref}
-            className="mt-6 inline-flex h-11 items-center bg-foreground px-4 text-sm text-background transition-colors hover:bg-[#2a3038]"
+            className="mt-6 inline-flex h-11 items-center bg-foreground px-4 text-sm text-background transition-colors hover:bg-foreground/80"
           >
             Request this reading
           </Link>

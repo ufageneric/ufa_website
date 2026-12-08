@@ -17,7 +17,7 @@ export default function ContactPage() {
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
             Talk to us
           </p>
-          <h1 className="mt-5 font-serif text-4xl leading-[1.1] tracking-[-0.02em] sm:text-5xl">
+          <h1 className="mt-5 font-serif text-4xl leading-[1.1] tracking-[0.004em] sm:text-5xl">
             Get a reading, or license the feed.
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted">

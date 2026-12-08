@@ -79,7 +79,7 @@ export function SignInForm() {
       ) : null}
       <button
         type="submit"
-        className="mt-6 inline-flex h-12 w-full items-center justify-center bg-foreground text-sm font-medium text-background transition-colors hover:bg-[#2a3038]"
+        className="mt-6 inline-flex h-12 w-full items-center justify-center bg-foreground text-sm font-medium text-background transition-colors hover:bg-foreground/80"
       >
         Sign in
       </button>

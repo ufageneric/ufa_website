@@ -38,7 +38,7 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
           <span className="mt-1 text-foreground">
             <SolutionIcon slug={solution.slug} />
           </span>
-          <h1 className="max-w-3xl font-serif text-4xl leading-[1.1] tracking-[-0.02em] text-balance sm:text-5xl">
+          <h1 className="max-w-3xl font-serif text-4xl leading-[1.1] tracking-[0.004em] text-balance sm:text-5xl">
             {solution.title}
           </h1>
         </div>
@@ -58,7 +58,7 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
         <div className="mt-14 flex flex-col gap-4 sm:flex-row sm:items-center">
           <Link
             href="/contact"
-            className="inline-flex h-12 items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-[#2a3038]"
+            className="inline-flex h-12 items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80"
           >
             Talk to us
           </Link>

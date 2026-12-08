@@ -13,7 +13,7 @@ const bands = [
   { id: "very-high", label: "150+", name: "Very high", color: "#9A3412", max: Infinity },
 ] as const;
 
-const unscored = "#E6E1D6";
+const unscored = "#E8E8E8";
 
 function bandFor(score: number) {
   return bands.find((band) => score < band.max) ?? bands[bands.length - 1];
@@ -73,7 +73,7 @@ export function DefaultMap() {
         <defs>
           <pattern id="unscored-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
             <rect width="7" height="7" fill={unscored} />
-            <path d="M0 7 L7 0" stroke="#D4CEC3" strokeWidth="1" />
+            <path d="M0 7 L7 0" stroke="#C8C8C8" strokeWidth="1" />
           </pattern>
         </defs>
         {statePaths.map((state) => {
@@ -90,7 +90,7 @@ export function DefaultMap() {
               d={state.d}
               fill={color}
               fillOpacity={dimmed ? 0.28 : 1}
-              stroke={selected ? "#14181D" : "#C9C2B4"}
+              stroke={selected ? "#000000" : "#BDBDBD"}
               strokeWidth={selected ? 1.6 : 0.7}
               vectorEffect="non-scaling-stroke"
               className="cursor-pointer outline-none"

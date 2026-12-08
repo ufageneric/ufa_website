@@ -31,7 +31,7 @@ export default function ResearchPage() {
         <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
           Research
         </p>
-        <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.1] tracking-[-0.02em] text-balance sm:text-5xl">
+        <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.1] tracking-[0.004em] text-balance sm:text-5xl">
           Decades of research. <span className="italic">Institutional trust.</span>
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-8 text-muted">

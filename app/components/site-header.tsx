@@ -24,8 +24,8 @@ export function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-background">
-      <div className="mx-auto flex h-16 max-w-[1120px] items-center justify-between px-5 sm:px-8">
+    <header className="theme-dark sticky top-0 z-40 border-b border-line">
+      <div className="mx-auto flex h-[4.5rem] max-w-[1120px] items-center justify-between px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
           <span className="font-serif text-[1.45rem] leading-none tracking-[-0.03em]">
             UFA
@@ -42,8 +42,8 @@ export function SiteHeader() {
               key={link.href}
               href={link.href}
               aria-current={pathname === link.href ? "page" : undefined}
-              className={`text-sm transition-colors hover:text-foreground ${
-                pathname === link.href ? "text-foreground" : "text-foreground/80"
+              className={`text-[15px] transition-colors hover:text-foreground ${
+                pathname === link.href ? "text-foreground" : "text-foreground/70"
               }`}
             >
               {link.label}
@@ -54,13 +54,13 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <Link
             href="/sign-in"
-            className="inline-flex h-9 items-center px-3 text-sm text-foreground transition-colors hover:bg-foreground/[0.04]"
+            className="inline-flex h-9 items-center px-3 text-sm text-foreground transition-colors hover:bg-foreground/10"
           >
             Sign in
           </Link>
           <Link
             href="/contact"
-            className="hidden h-9 items-center bg-foreground px-3.5 text-sm text-background transition-colors hover:bg-[#2a3038] sm:inline-flex"
+            className="hidden h-9 items-center bg-foreground px-3.5 text-sm text-background transition-colors hover:bg-foreground/80 sm:inline-flex"
           >
             Talk to us
           </Link>

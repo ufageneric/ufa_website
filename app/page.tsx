@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DefaultMap } from "./components/default-map";
+import { MeasureMark } from "./components/measure-mark";
 import { SampleReading } from "./components/sample-reading";
 import { SiteShell } from "./components/site-shell";
 import { SolutionIcon } from "./components/solution-icon";
@@ -8,10 +9,8 @@ import { solutions } from "./data/solutions";
 
 const comparison = [
   ["Borrower & collateral", "Location & economic outlook"],
-  ["FICO, LTV and DTI", "Default, prepayment and home value outlook"],
-  ["Primarily point-in-time assessment", "Forward-looking risk intelligence"],
-  ["Borrower financial characteristics", "Local economic and housing conditions"],
-  ["Traditional credit risk assessment", "Life-of-loan geographic risk assessment"],
+  ["FICO, LTV and DTI", "Local economic and housing forecasts"],
+  ["Borrower-level credit assessment", "Forward-looking geographic risk"],
 ];
 
 const accessRows = [
@@ -49,94 +48,39 @@ const accessOptions = [
   },
 ] as const;
 
-const workflow = [
-  { index: "01", title: "Access", body: "Obtain ForeScore data" },
-  { index: "02", title: "Match", body: "Match by ZIP code and loan origination date" },
-  { index: "03", title: "Integrate", body: "Incorporate risk indices into existing models" },
-  { index: "04", title: "Analyze", body: "Evaluate portfolio risk and performance" },
-];
-
 const measures = [
   {
-    index: "01",
+    mark: "default" as const,
     title: "Default risk",
-    body: "Anticipate geographic differences in mortgage default risk across loan vintages, housing markets and economic cycles.",
-    applications: [
-      "Credit risk assessment",
-      "Whole-loan and RMBS valuation",
-      "Expected credit loss and CECL estimation",
-      "Portfolio risk monitoring",
-    ],
+    body: "Anticipate geographic differences in mortgage default risk across markets and loan vintages.",
   },
   {
-    index: "02",
+    mark: "prepayment" as const,
     title: "Prepayment risk",
-    body: "Forecast location-specific mortgage prepayment behavior and its implications for portfolio cash flows, investment returns and duration.",
-    applications: [
-      "Mortgage cash-flow forecasting",
-      "RMBS investment analysis",
-      "Mortgage servicing rights valuation",
-      "Portfolio duration management",
-    ],
+    body: "Forecast mortgage prepayment behavior and its implications for portfolio cash flows.",
   },
   {
-    index: "03",
+    mark: "value" as const,
     title: "Home value outlook",
-    body: "Assess future collateral values and local housing market trajectories using forward-looking economic intelligence.",
-    applications: [
-      "Collateral valuation",
-      "Loss severity estimation",
-      "Geographic concentration analysis",
-      "Portfolio stress testing",
-    ],
+    body: "Assess future collateral values and local housing market trajectories.",
   },
 ];
 
-type Milestone = {
-  label: string;
-  title: string;
-  body: string;
-  href?: string;
-  source?: string;
-};
-
-const priorResearch = {
-  label: "Late 1980s",
-  title: "Academic default research",
-  body: "Research preceding the firm identified rising mortgage default risk ahead of the late-1980s housing downturn.",
-};
-
-const proof: Milestone[] = [
+const record = [
   {
-    label: "1990",
+    year: "1990",
     title: "Research-driven foundation",
-    body: "UFA was established by finance academics to advance mortgage risk analytics through local economic research.",
+    body: "UFA founded on academic research in mortgage finance.",
   },
   {
-    label: "1990s–2000s",
-    title: "Geographic risk modeling",
-    body: "Development of econometric models linking local housing and economic conditions to mortgage performance.",
-    href: "https://doi.org/10.1111/1540-6229.00731",
-    source: "Mortgage Default in Local Markets, Real Estate Economics, 1997",
+    year: "2006",
+    title: "Institutional adoption",
+    body: "ForeScore integrated into Fitch Ratings’ mortgage risk analytics.",
   },
   {
-    label: "2006",
-    title: "Institutional integration",
-    body: "ForeScore became integrated into Fitch Ratings’ mortgage credit risk analytics.",
-  },
-  {
-    label: "2006–2008",
-    title: "Housing market stress",
-    body: "UFA’s research identified emerging mortgage credit risks during the housing market cycle.",
-    href: "https://doi.org/10.1016/j.jhe.2011.04.005",
-    source: "The Great Surge in Mortgage Defaults 2006–2009, Journal of Housing Economics, 2011",
-  },
-  {
-    label: "Today",
-    title: "Institutional mortgage intelligence",
-    body: "ForeScore delivers location-specific mortgage risk intelligence to support investment, valuation and risk management.",
-    href: "https://ufanet.com/research",
-    source: "UFA research library",
+    year: "Today",
+    title: "Mortgage risk intelligence",
+    body: "Forward-looking geographic intelligence for institutional portfolios.",
   },
 ];
 
@@ -150,24 +94,24 @@ export default function Home() {
   return (
     <SiteShell>
       <section className="mx-auto max-w-[1120px] px-5 pb-8 pt-16 sm:px-8 sm:pt-20">
-        <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+        <p className="eyebrow uppercase text-muted">
           ForeScore · location risk
         </p>
-        <h1 className="mt-5 max-w-[11em] font-serif text-[2.45rem] leading-[1.05] tracking-[-0.03em] sm:max-w-none sm:text-6xl lg:text-[4.35rem] lg:leading-[1.02]">
+        <h1 className="mt-6 max-w-[11em] font-serif text-[2.6rem] leading-[1.06] tracking-[0.004em] text-balance sm:max-w-none sm:text-6xl lg:text-[4.5rem] lg:leading-[1.05]">
           See the next credit cycle
           <br />
           <span className="italic">before it hits your portfolio.</span>
         </h1>
         <div className="mt-12 grid items-stretch gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
           <div>
-            <p className="max-w-xl text-lg leading-8 text-muted">
+            <p className="max-w-xl text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6]">
               ZIP-level default, prepayment and home-value forecasts for every loan —
               built on 35 years of mortgage research.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#lookup"
-                className="inline-flex h-12 items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-[#2a3038]"
+                className="inline-flex h-12 items-center justify-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80"
               >
                 Look up a ZIP code
               </a>
@@ -201,62 +145,66 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="advantage" className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-        <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
-          The ForeScore advantage
-        </p>
-        <h2 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] sm:text-5xl">
-          Your model knows the borrower.
-          <br />
-          <span className="italic">ForeScore knows the market.</span>
-        </h2>
-        <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-          Traditional underwriting metrics capture borrower creditworthiness and collateral
-          leverage. But they don’t fully capture where local housing markets and economic
-          conditions are headed.
-        </p>
-        <p className="mt-6 max-w-2xl text-lg leading-8">
-          Employment shocks, housing supply, migration patterns and home price cycles vary
-          significantly across local markets. Historical data reveals where risk has been.
-          ForeScore predicts where it is going.
-        </p>
-        <div className="mt-12 border border-line md:grid md:grid-cols-2">
-          <p className="border-b border-line px-7 py-6 text-[11px] font-medium uppercase tracking-[0.16em] text-muted sm:px-10 md:border-r">
-            Traditional underwriting
-          </p>
-          <p className="border-b border-line bg-foreground px-7 py-6 text-[11px] font-medium uppercase tracking-[0.16em] text-background/60 sm:px-10 md:border-background/20">
-            ForeScore intelligence
-          </p>
-          {comparison.map(([traditional, forescore], index) => {
-            const last = index === comparison.length - 1;
-            return (
-              <div key={traditional} className="contents">
-                <p
-                  className={`border-line px-7 py-4 text-base leading-7 sm:px-10 md:border-r ${last ? "" : "border-b"}`}
-                >
-                  {traditional}
+      <section id="advantage" className="theme-dark">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <div className="grid items-start gap-14 lg:grid-cols-2 lg:gap-16">
+            <div className="max-w-[600px]">
+              <p className="eyebrow uppercase text-muted">
+                The ForeScore advantage
+              </p>
+              <h2 className="mt-5 font-serif text-5xl leading-[1.12] tracking-[0.004em] sm:text-[3.5rem]">
+                Your model knows
+                <br />
+                the borrower.
+                <span className="mt-3 block italic text-muted">
+                  ForeScore knows
+                  <br />
+                  the market.
+                </span>
+              </h2>
+              <div className="mt-8 space-y-4 text-lg leading-[1.7] text-muted lg:text-xl lg:leading-[1.6]">
+                <p>
+                  Traditional credit metrics assess the borrower. ForeScore adds forward-looking
+                  intelligence on local economic conditions, housing markets and geographic risk.
                 </p>
-                <p
-                  className={`bg-foreground px-7 py-4 text-base leading-7 text-background/85 sm:px-10 ${last ? "" : "border-b border-line md:border-background/20"}`}
-                >
-                  {forescore}
+                <p>Together, they provide a more complete view of mortgage performance.</p>
+              </div>
+            </div>
+            <div className="border border-line">
+              <div className="grid grid-cols-2 border-b border-line">
+                <p className="px-5 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-muted sm:px-6">
+                  Traditional underwriting
+                </p>
+                <p className="border-l border-line bg-card px-5 py-4 text-[11px] font-medium uppercase tracking-[0.16em] sm:px-6">
+                  ForeScore intelligence
                 </p>
               </div>
-            );
-          })}
+              {comparison.map(([traditional, forescore], index) => (
+                <div
+                  key={traditional}
+                  className={`grid grid-cols-2 ${index === comparison.length - 1 ? "" : "border-b border-line"}`}
+                >
+                  <p className="px-5 py-5 text-sm leading-6 sm:px-6">{traditional}</p>
+                  <p className="border-l border-line bg-card px-5 py-5 text-sm leading-6 sm:px-6">
+                    {forescore}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="map" className="border-t border-line">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+      <section id="map">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <p className="eyebrow uppercase text-muted">
             Default outlook
           </p>
           <div className="mt-5 grid items-end gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] text-balance sm:text-5xl">
+            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
               Where default risk sits.
             </h2>
-            <p className="max-w-md text-lg leading-8 text-muted lg:justify-self-end">
+            <p className="max-w-md text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6] lg:justify-self-end">
               ForeScore default by state, indexed to 100. Color runs from very low, below
               70, to very high, 150 and above.
             </p>
@@ -265,113 +213,79 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="measures" className="border-t border-line">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
-            What ForeScore delivers
-          </p>
-          <div className="mt-5 grid items-end gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] text-balance sm:text-5xl">
-              Forward-looking intelligence for the life of every mortgage.
-            </h2>
-            <div className="max-w-md space-y-4 text-lg leading-8 text-muted lg:justify-self-end">
-              <p>
-                ForeScore quantifies location-specific mortgage risk at the ZIP code level,
-                differentiated by loan origination date and extending across the full 30-year
-                life of a mortgage.
+      <section id="measures" className="theme-dark">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <div className="grid items-end gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
+            <div>
+              <p className="eyebrow uppercase text-muted">
+                What ForeScore delivers
               </p>
-              <p>Three complementary measures provide a comprehensive view of geographic mortgage risk.</p>
+              <h2 className="mt-5 max-w-2xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
+                Three measures.
+                <span className="block italic text-muted">A more complete view of mortgage risk.</span>
+              </h2>
             </div>
+            <Link
+              href="/forescore"
+              className="group/cta inline-flex h-12 items-center gap-3 self-start border border-foreground/40 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background lg:self-end"
+            >
+              Explore ForeScore
+              <span aria-hidden="true" className="transition-transform group-hover/cta:translate-x-1">
+                →
+              </span>
+            </Link>
           </div>
-          <ol className="mt-14 grid border border-line lg:grid-cols-3">
-            {measures.map((measure) => (
-              <li
-                key={measure.index}
-                className="flex flex-col border-b border-line p-7 last:border-b-0 sm:p-8 lg:border-b-0 lg:border-r lg:last:border-r-0"
-              >
-                <p className="font-mono text-xs text-muted">{measure.index}</p>
-                <h3 className="mt-4 font-serif text-3xl tracking-tight">{measure.title}</h3>
-                <p className="mt-4 text-base leading-7 text-muted">{measure.body}</p>
-                <div className="mt-8 border-t border-line pt-5 lg:mt-auto lg:pt-6">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
-                    Key applications
-                  </p>
-                  <ul className="mt-4 space-y-2.5">
-                    {measure.applications.map((application) => (
-                      <li key={application} className="text-sm leading-6">
-                        {application}
-                      </li>
-                    ))}
-                  </ul>
+          <ol className="mt-16 grid gap-12 md:grid-cols-3 md:gap-6 lg:gap-8">
+            {measures.map((measure, index) => (
+              <li key={measure.title} className="group flex flex-col">
+                <div className="overflow-hidden border border-line bg-[radial-gradient(120%_90%_at_80%_0%,#262626_0%,#0a0a0a_70%)] px-4 pb-3 pt-5 transition-colors duration-300 group-hover:border-foreground/40">
+                  <MeasureMark kind={measure.mark} />
                 </div>
+                <div className="mt-7 flex items-baseline gap-4 border-t border-line pt-6">
+                  <span className="font-mono text-xs text-[#F5B544]">0{index + 1}</span>
+                  <h3 className="font-serif text-[1.75rem] leading-tight tracking-tight lg:text-[2rem]">
+                    {measure.title}
+                  </h3>
+                </div>
+                <p className="mt-3 max-w-sm pl-9 text-base leading-7 text-muted">{measure.body}</p>
               </li>
             ))}
           </ol>
-          <p className="mt-10 max-w-3xl font-serif text-2xl leading-snug tracking-[-0.02em] text-balance sm:text-[1.75rem]">
-            One analytical framework. Three complementary risk measures. A more complete view
-            of mortgage performance.
-          </p>
         </div>
       </section>
 
-      <section id="proof" className="border-t border-line">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+      <section id="proof">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <p className="eyebrow uppercase text-muted">
             Our track record
           </p>
-          <div className="mt-5 grid items-end gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] text-balance sm:text-5xl">
-              Decades of research.
-              <br />
-              <span className="italic">Institutional trust.</span>
-            </h2>
-            <p className="max-w-md text-lg leading-8 text-muted lg:justify-self-end">
-              Built on academic research. Refined through economic cycles. Applied to
-              institutional mortgage risk models.
-            </p>
-          </div>
-          <div className="mt-14 border border-line bg-card px-7 py-7 sm:px-8">
-            <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
-              Before the firm
-            </p>
-            <div className="mt-5 grid gap-3 md:grid-cols-12 md:gap-8">
-              <p className="font-mono text-sm text-muted md:col-span-3 md:pt-1">
-                {priorResearch.label}
-              </p>
-              <div className="md:col-span-9">
-                <h3 className="font-serif text-2xl tracking-tight">{priorResearch.title}</h3>
-                <p className="mt-2 max-w-2xl text-base leading-7 text-muted">{priorResearch.body}</p>
-              </div>
-            </div>
-          </div>
-          <ol className="mt-10 border-t border-line">
-            {proof.map((item) => (
-              <li
-                key={item.label}
-                className="grid gap-3 border-b border-line py-8 md:grid-cols-12 md:gap-8"
-              >
-                <p className="font-mono text-sm text-muted md:col-span-3 md:pt-1">{item.label}</p>
-                <div className="md:col-span-9">
-                  <h3 className="font-serif text-2xl tracking-tight">{item.title}</h3>
-                  <p className="mt-2 max-w-2xl text-base leading-7 text-muted">{item.body}</p>
-                  {item.href ? (
-                    <a
-                      href={item.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`View research: ${item.source}`}
-                      className="mt-4 inline-flex text-sm underline decoration-line underline-offset-4 hover:decoration-foreground"
-                    >
-                      View research →
-                    </a>
-                  ) : null}
-                </div>
+          <h2 className="mt-5 max-w-xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
+            Decades of research.
+            <br />
+            <span className="italic">Institutional trust.</span>
+          </h2>
+          <ol className="mt-14 grid gap-10 sm:grid-cols-3 sm:gap-8">
+            {record.map((item) => (
+              <li key={item.year} className="border-t-2 border-foreground pt-6">
+                <p className="font-serif text-5xl leading-none tracking-[-0.03em] lg:text-6xl">
+                  {item.year}
+                </p>
+                <h3 className="mt-6 text-[11px] font-medium uppercase tracking-[0.18em]">
+                  {item.title}
+                </h3>
+                <p className="mt-3 max-w-xs text-base leading-7 text-muted">{item.body}</p>
               </li>
             ))}
           </ol>
+          <Link
+            href="/research"
+            className="mt-10 inline-flex text-sm underline decoration-line underline-offset-4 hover:decoration-foreground"
+          >
+            Explore Our Research →
+          </Link>
           <figure className="mt-16 grid border border-line lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
             <figcaption className="border-b border-line p-7 sm:p-10 lg:border-b-0 lg:border-r">
-              <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+              <p className="eyebrow uppercase text-muted">
                 Fitch Ratings
               </p>
               <h3 className="mt-5 font-serif text-3xl leading-[1.15] tracking-tight text-balance sm:text-4xl">
@@ -408,16 +322,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="clients" className="border-t border-line">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+      <section id="clients" className="theme-dark">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <p className="eyebrow uppercase text-muted">
             Institutional solutions
           </p>
           <div className="mt-5 grid items-end gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] text-balance sm:text-5xl">
+            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
               Built for institutions that manage mortgage risk.
             </h2>
-            <p className="max-w-md text-lg leading-8 text-muted lg:justify-self-end">
+            <p className="max-w-md text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6] lg:justify-self-end">
               From individual loan acquisitions to multibillion-dollar portfolios, ForeScore
               delivers forward-looking geographic intelligence across the residential mortgage
               investment lifecycle.
@@ -455,16 +369,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="access" className="border-t border-line">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+      <section id="access">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <p className="eyebrow uppercase text-muted">
             Flexible data access
           </p>
           <div className="mt-5 grid items-end gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[-0.02em] text-balance sm:text-5xl">
+            <h2 className="max-w-xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
               From a single ZIP code to your entire portfolio.
             </h2>
-            <p className="max-w-md text-lg leading-8 text-muted lg:justify-self-end">
+            <p className="max-w-md text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6] lg:justify-self-end">
               Access ForeScore through individual geographic queries or enterprise data
               licensing designed around your institution&apos;s analytical requirements.
             </p>
@@ -549,33 +463,24 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-16">
-            <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
-              Enterprise workflow
-            </p>
-            <ol className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {workflow.map((step) => (
-                <li key={step.index} className="border border-line p-7">
-                  <p className="font-mono text-xs text-muted">{step.index}</p>
-                  <h3 className="mt-4 font-serif text-2xl tracking-tight">{step.title}</h3>
-                  <p className="mt-3 text-sm leading-6 text-muted">{step.body}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
         </div>
       </section>
 
-      <section className="bg-foreground text-background">
-        <div className="mx-auto flex max-w-[1120px] flex-col items-start gap-8 px-5 py-20 sm:px-8 sm:py-28 md:flex-row md:items-end md:justify-between">
-          <h2 className="max-w-[16ch] font-serif text-4xl leading-[1.08] tracking-[-0.02em] sm:text-6xl">
-            Know your collateral, not just your borrower.
-          </h2>
+      <section className="theme-dark">
+        <div className="mx-auto flex max-w-[1120px] flex-col items-start gap-8 px-5 py-20 sm:px-8 sm:py-28 lg:py-40 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-xl">
+            <h2 className="font-serif text-4xl leading-[1.12] tracking-[0.004em] sm:text-6xl">
+              What risks are hidden in your portfolio?
+            </h2>
+            <p className="mt-5 max-w-md text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6]">
+              Discover what ForeScore can reveal about your mortgage exposure.
+            </p>
+          </div>
           <Link
             href="/contact"
-            className="inline-flex h-12 shrink-0 items-center bg-background px-5 text-sm font-medium text-foreground transition-colors hover:bg-[#e7e2d8]"
+            className="inline-flex h-12 shrink-0 items-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80"
           >
-            Get started
+            Request a Sample Analysis
           </Link>
         </div>
       </section>

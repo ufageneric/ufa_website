@@ -151,7 +151,7 @@ export function ContactForm() {
       ) : null}
       <button
         type="submit"
-        className="mt-6 inline-flex h-12 items-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-[#2a3038]"
+        className="mt-6 inline-flex h-12 items-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80"
       >
         Get started
       </button>

@@ -15,7 +15,7 @@ export default function SignInPage() {
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-background/55">
             Client access
           </p>
-          <h1 className="mt-10 max-w-[12ch] font-serif text-4xl leading-[1.08] tracking-[-0.02em] sm:text-5xl lg:mt-0 lg:text-6xl">
+          <h1 className="mt-10 max-w-[12ch] font-serif text-4xl leading-[1.08] tracking-[0.004em] sm:text-5xl lg:mt-0 lg:text-6xl">
             Know your collateral, <span className="italic">not just your borrower.</span>
           </h1>
           <p className="mt-10 text-sm text-background/60 lg:mt-0">
