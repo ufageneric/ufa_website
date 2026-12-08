@@ -3,6 +3,7 @@ import { DefaultMap } from "./components/default-map";
 import { MeasureMark } from "./components/measure-mark";
 import { SampleReading } from "./components/sample-reading";
 import { SiteShell } from "./components/site-shell";
+import { StateTicker } from "./components/state-ticker";
 import { SolutionIcon } from "./components/solution-icon";
 import { ZipLookup } from "./components/zip-lookup";
 import { solutions } from "./data/solutions";
@@ -196,7 +197,7 @@ export default function Home() {
       </section>
 
       <section id="map">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+        <div className="mx-auto max-w-[1120px] px-5 pb-16 pt-20 sm:px-8 sm:pb-20 sm:pt-28 lg:pb-24 lg:pt-40">
           <p className="eyebrow uppercase text-muted">
             Default outlook
           </p>
@@ -211,6 +212,7 @@ export default function Home() {
           </div>
           <DefaultMap />
         </div>
+        <StateTicker />
       </section>
 
       <section id="measures" className="theme-dark">
@@ -255,35 +257,52 @@ export default function Home() {
       </section>
 
       <section id="proof">
-        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+        <div className="mx-auto max-w-[1120px] px-5 pt-20 sm:px-8 sm:pt-28 lg:pt-40">
           <p className="eyebrow uppercase text-muted">
             Our track record
           </p>
-          <h2 className="mt-5 max-w-xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
-            Decades of research.
-            <br />
-            <span className="italic">Institutional trust.</span>
-          </h2>
-          <ol className="mt-14 grid gap-10 sm:grid-cols-3 sm:gap-8">
-            {record.map((item) => (
-              <li key={item.year} className="border-t-2 border-foreground pt-6">
-                <p className="font-serif text-5xl leading-none tracking-[-0.03em] lg:text-6xl">
+          <div className="mt-6 grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
+            <h2 className="font-serif text-5xl leading-[1.04] tracking-[0.004em] sm:text-7xl lg:text-[5.25rem]">
+              Decades of research.
+              <span className="block italic text-muted">Institutional trust.</span>
+            </h2>
+            <Link
+              href="/research"
+              className="group/cta inline-flex h-12 items-center gap-3 self-start border border-foreground/40 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background lg:mb-3 lg:self-end"
+            >
+              Explore Our Research
+              <span aria-hidden="true" className="transition-transform group-hover/cta:translate-x-1">
+                →
+              </span>
+            </Link>
+          </div>
+        </div>
+
+        <div className="relative mt-16 sm:mt-20 lg:mt-24">
+          <div className="absolute inset-x-0 top-0 hidden h-px bg-foreground sm:block" aria-hidden="true" />
+          <ol className="mx-auto grid max-w-[1120px] gap-10 px-5 sm:grid-cols-3 sm:gap-8 sm:px-8">
+            {record.map((item, index) => (
+              <li key={item.year} className="relative border-t border-foreground pt-8 sm:border-t-0 sm:pt-12">
+                <span
+                  className={`absolute -top-[5px] left-0 hidden h-2.5 w-2.5 sm:block ${
+                    index === record.length - 1 ? "bg-[#D97706]" : "bg-foreground"
+                  }`}
+                  aria-hidden="true"
+                />
+                <p className="font-serif text-6xl leading-none tracking-[0.004em] lg:text-[5.5rem]">
                   {item.year}
                 </p>
-                <h3 className="mt-6 text-[11px] font-medium uppercase tracking-[0.18em]">
+                <h3 className="mt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
                   {item.title}
                 </h3>
                 <p className="mt-3 max-w-xs text-base leading-7 text-muted">{item.body}</p>
               </li>
             ))}
           </ol>
-          <Link
-            href="/research"
-            className="mt-10 inline-flex text-sm underline decoration-line underline-offset-4 hover:decoration-foreground"
-          >
-            Explore Our Research →
-          </Link>
-          <figure className="mt-16 grid border border-line lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
+        </div>
+
+        <div className="mx-auto max-w-[1120px] px-5 pb-20 pt-20 sm:px-8 sm:pb-28 sm:pt-28 lg:pb-40">
+          <figure className="grid border border-line lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
             <figcaption className="border-b border-line p-7 sm:p-10 lg:border-b-0 lg:border-r">
               <p className="eyebrow uppercase text-muted">
                 Fitch Ratings
