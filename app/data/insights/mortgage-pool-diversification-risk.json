@@ -1,0 +1,192 @@
+{
+  "slug": "mortgage-pool-diversification-risk",
+  "title": "Diversified is Not the Same as Safe",
+  "summary": "Big mortgage pools look diversified, but borrowers in the same town struggle together when the local economy turns. Scoring 59 pools from 2006–07, we found local economic risk of 1.7 to 3.7 times the 1990s loss rate. Score the place, not just the borrower.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Nov 2026",
+  "thumbnail": {
+    "src": "/insights/mortgage-pool-diversification-risk/cover.png",
+    "width": 576,
+    "height": 563
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "Flip one coin and you cannot say how it will land. Flip ten thousand and you can predict, almost exactly, that half will come up heads. Mortgage pools rest on the same logic. One borrower may lose a job or fall ill. Among thousands of borrowers, those misfortunes arrive at different times and average out."
+    },
+    {
+      "t": "p",
+      "html": "The logic has a catch. It works only when each coin is flipped on its own. A household's bad luck is its own, but a town's bad luck is shared. When the RV plants in Elkhart lay off a third of their workers, or the housing boom in Stockton ends, hundreds of borrowers in the same place struggle at the same time. Their troubles do not cancel. They pile up."
+    },
+    {
+      "t": "p",
+      "html": "So the number of loans in a pool says less than it seems to. A pool of 5,000 mortgages can still be a bet on a few dozen local economies. To know how risky it is, you have to know where the loans are."
+    },
+    {
+      "t": "h2",
+      "html": "What we measured"
+    },
+    {
+      "t": "p",
+      "html": "We looked at 59 mortgage pools sold to investors in 2006 and 2007, at the peak of the housing boom. Together they held 216,564 loans worth $52 billion. Most were subprime, made to borrowers with weak credit. A dozen were prime or Alt-A, made to borrowers with stronger credit."
+    },
+    {
+      "t": "p",
+      "html": "We gave each loan a ForeScore. ForeScore ignores the borrower entirely. It knows nothing about credit scores, down payments or incomes. It measures one thing: the economic environment the loan's location would face over the life of the loan, as of the day the loan was made. The scale is simple. A score of 1.0 equals the average loss rate on all loans in the 1990s. A score of 2.0 means twice that."
+    },
+    {
+      "t": "p",
+      "html": "We then combined the loan scores into one score for each pool. There is nothing special about these pools. They are simply large, public and well documented, which makes them a good place to test an idea. The same test works on any bank's loan book or any portfolio of servicing rights."
+    },
+    {
+      "t": "h2",
+      "html": "Big pools, different economies"
+    },
+    {
+      "t": "p",
+      "html": "If pooling \"diversified away\" place risk, these pools should have looked alike. They did not. Their ForeScores ran from 1.65 to 3.65. The loans in the riskiest pools faced local economies that would push defaults more than 120 percent higher than the loans in the safest pools faced."
+    },
+    {
+      "t": "p",
+      "html": "These were not small or narrow pools. Most held thousands of loans in more than a thousand ZIP codes, usually across nearly every state. Nor does timing explain the gap. In just three months, April to June 2007, 16 pools ranged from 1.99 to 3.65."
+    },
+    {
+      "t": "img",
+      "src": "/insights/mortgage-pool-diversification-risk/figure-1.png",
+      "width": 576,
+      "height": 563,
+      "alt": ""
+    },
+    {
+      "t": "caption",
+      "html": "UFA ForeScore applied to loan files of 59 private-label pools filed with the SEC, 2006–2007"
+    },
+    {
+      "t": "p",
+      "html": "Even among large, national pools, the local economic risk ran from 1.65 to 3.65."
+    },
+    {
+      "t": "p",
+      "html": "Could the spread simply reflect different borrowers? Pools A and B, marked on the chart, say no. Countrywide sold them four months apart in 2007. Each held about 3,000 loans spread across all 50 states and more than 2,000 ZIP codes. Their borrowers had the same average credit score and put down the same share of the price. On paper, pool B even looked slightly worse. But pool A's loans faced local economies with 3.4 times the 1990s loss rate. Pool B's faced 2.7 times."
+    },
+    {
+      "t": "table",
+      "rows": [
+        [
+          "Pool A: CWABS 2007-11",
+          "Pool B: CWABS 2007-13"
+        ],
+        [
+          "Loans scored",
+          "2,768",
+          "3,359"
+        ],
+        [
+          "States / ZIP codes",
+          "51 / 2,152",
+          "51 / 2,540"
+        ],
+        [
+          "Mean credit score (FICO)",
+          "595",
+          "593"
+        ],
+        [
+          "Mean loan-to-value",
+          "75%",
+          "75%"
+        ],
+        [
+          "Mean note rate",
+          "8.59%",
+          "8.80%"
+        ],
+        [
+          "Average loan balance",
+          "$213,000",
+          "$238,000"
+        ],
+        [
+          "<strong>Forescore</strong>",
+          "<strong>3.37</strong>",
+          "<strong>2.69</strong>"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "html": "An investor reading the standard pool statistics could not have told these two apart. The difference was not who the borrowers were. It was where they lived."
+    },
+    {
+      "t": "p",
+      "html": "One more fact stands out. Not a single pool scored below 1.65. Every pool, even the safest, faced local economies riskier than the 1990s average. Most sat at two to three times that level."
+    },
+    {
+      "t": "h2",
+      "html": "Why the standard measures miss it"
+    },
+    {
+      "t": "p",
+      "html": "Credit scores and loan-to-value ratios describe the borrower and the loan. They are silent about the town. Two borrowers with a 600 credit score look identical on a spreadsheet. One may live in a metro area where jobs are growing. The other may live in one where a building boom is about to go bust."
+    },
+    {
+      "t": "p",
+      "html": "Pools also inherit the geography of the lenders behind them. Lending is local. Brokers, builders and loan officers cluster where demand is hottest, and the hottest markets can be the ones closest to a turn. A pool assembled from a lender's busiest offices carries that lender's map, however many states it touches. Counting states and ZIP codes measures breadth. It does not measure exposure."
+    },
+    {
+      "t": "h2",
+      "html": "What it means for any loan portfolio"
+    },
+    {
+      "t": "p",
+      "html": "None of this is just history. Every mortgage portfolio today has a geography, and that geography carries risk."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Loss reserves.</strong> Under CECL, the accounting rule that makes lenders reserve for expected lifetime losses, two books with the same credit profile can need very different reserves. A model that sees only the borrowers will set them the same."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Stress tests.</strong> Downturns are national in the headlines and local in the losses. A book concentrated in fragile markets will lose more than its averages predict."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Buying loans or servicing rights.</strong> A buyer who compares two packages on credit score and loan-to-value is comparing only half the risk."
+    },
+    {
+      "t": "p",
+      "html": "The remedy is straightforward. Score the place as well as the borrower. Add up the place risk across the whole book. Then compare books on both."
+    },
+    {
+      "t": "h2",
+      "html": "The takeaway"
+    },
+    {
+      "t": "p",
+      "html": "The law of large numbers is a powerful tool, but it comes with fine print: the risks must be independent. Borrowers, for the most part, are. Places are not. A pool of loans is only as diversified as the local economies behind it."
+    },
+    {
+      "t": "p",
+      "html": "Before the crisis, investors counted loans and counted states. They should have asked where the loans were, and what kind of places those were. It is still the right question to ask of any loan book today."
+    },
+    {
+      "t": "h2",
+      "html": "How much place risk is in your book?"
+    },
+    {
+      "t": "p",
+      "html": "UFA can score any loan portfolio, from a bank's mortgage book to a package of whole loans or servicing rights. We show how much place risk it carries, where that risk is concentrated, and how it compares with other books."
+    },
+    {
+      "t": "p",
+      "html": "<strong>Try it on your own loans, free.</strong> Send us a sample loan file and we will score it at no cost. You will see how much place risk it carries and where that risk sits. To get started, contact us at <a href=\"/contact\">ufanet.com/contact</a>."
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

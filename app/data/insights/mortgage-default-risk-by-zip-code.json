@@ -1,0 +1,109 @@
+{
+  "slug": "mortgage-default-risk-by-zip-code",
+  "title": "Where Will Today’s Mortgage Default?",
+  "summary": "We placed one identical loan in every U.S. ZIP code and asked: Where is it most likely to default? For the riskiest places -- led by Detroit, Newark and a surprise in rural South Carolina -- the odds run 4 to 5 times the national average.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Nov 2026",
+  "thumbnail": {
+    "src": "/insights/mortgage-default-risk-by-zip-code/cover.png",
+    "width": 576,
+    "height": 480
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "Suppose you could make the exact same mortgage in every ZIP code in the country. Same borrower, same credit score, same down payment, same rate and terms. Where would that loan be most likely to go bad?"
+    },
+    {
+      "t": "p",
+      "html": "Each quarter, UFA asks that question of its ZIP-code forecasting model. The answer says a great deal about place. Two borrowers with720 credit scores and 20 percent down can face very different odds of default,depending only on where they buy."
+    },
+    {
+      "t": "h2",
+      "html": "How we build the estimates"
+    },
+    {
+      "t": "p",
+      "html": "Our model forecasts the economy of every ZIP code in the country. It projects local employment, incomes, house prices and related conditions over the entire future life of the loan."
+    },
+    {
+      "t": "p",
+      "html": "Then we run a simple experiment. We take one loan of constant quality: the same borrower, the same credit, the same down payment and the same terms. We place that loan in each ZIP code and ask how likely it is to default, given the local economy we expect there."
+    },
+    {
+      "t": "p",
+      "html": "Because the loan never changes, the borrower plays no part. Any difference in expected default comes from the place alone. The estimates also look forward. They reflect future local conditions, not past default rates."
+    },
+    {
+      "t": "p",
+      "html": "We report the result as an index. A value of 1.0 is the historical national average, so a ZIP code at 4.0 carries four times the average risk for the same loan."
+    },
+    {
+      "t": "h2",
+      "html": "Where the risk is highest"
+    },
+    {
+      "t": "p",
+      "html": "The map shows the 100 ZIP codes where our identical loan is most likely to default. Five ZIP codes tie at the cutoff, so 101 appear."
+    },
+    {
+      "t": "img",
+      "src": "/insights/mortgage-default-risk-by-zip-code/figure-1.png",
+      "width": 576,
+      "height": 480,
+      "alt": ""
+    },
+    {
+      "t": "p",
+      "html": "The gaps are large. In the riskiest ZIP codes, the same loan is 4 to 5 times as likely to default as the national average. The risk is also concentrated. Nearly two-thirds of the top 100 sit in just ten counties."
+    },
+    {
+      "t": "p",
+      "html": "Old industrial metros dominate the list. The Detroit area alone has 18 ZIP codes, and nearby Flint adds 4 more. Newark has 8. Pittsburghand East St. Louis have 6 each."
+    },
+    {
+      "t": "p",
+      "html": "Then there is a surprise. Vance, a small town in Orangeburg County, South Carolina, ties Newark for the top spot. Three more towns in thesame county make the list."
+    },
+    {
+      "t": "h2",
+      "html": "Why these places"
+    },
+    {
+      "t": "p",
+      "html": "Most of these places share a story—volatile employment andlack of resilience when economic conditions change."
+    },
+    {
+      "t": "p",
+      "html": "Detroit is the clearest case. The city is heavily dependenton employment in the auto industry, perhaps the second most volatile consumersector after housing. When the auto sector turns down, employees are laid offfor extended periods, stressing households with limited resources."
+    },
+    {
+      "t": "p",
+      "html": "Housing lasts for decades. When a local economy weakens, itshomes do not disappear. Instead, they lose value. Owners end up with littleequity, and incomes are under strain."
+    },
+    {
+      "t": "p",
+      "html": "In that setting, a bad year is enough. A lost job or acostly repair can turn a sound loan into a default. A borrower with the sameprofile in a more resilient market could sell the house or refinance. Here,those exits are often closed."
+    },
+    {
+      "t": "h2",
+      "html": "What it means for your portfolio"
+    },
+    {
+      "t": "p",
+      "html": "Credit scores and loan-to-value ratios tell you about theborrower. They tell you nothing about the place. Two loans that look identicalon paper can carry very different risk, depending on where the house sits."
+    },
+    {
+      "t": "p",
+      "html": "Place risk also moves. When a plant closes or a new employerarrives, a ZIP code's outlook can shift within a few quarters. That is why wererun this experiment every quarter."
+    },
+    {
+      "t": "p",
+      "html": "So, what's in your portfolio? To see how your loans line upagainst local economic risk, <a href=\"/contact\"><strong>contact UFA</strong></a>."
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

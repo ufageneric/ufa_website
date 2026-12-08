@@ -1,0 +1,204 @@
+{
+  "slug": "why-mortgage-default-risk-is-local",
+  "title": "Why Mortgage Default Risk is Local, Not National",
+  "summary": "Mortgage default is a local event, not a national one: and models built on national averages miss the risks that matter most.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Oct 2026",
+  "thumbnail": {
+    "src": "/insights/why-mortgage-default-risk-is-local/cover.png",
+    "width": 676,
+    "height": 336
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "For decades analysts and policymakers have tried to understand mortgage performance by staring at national aggregates – national home price indices, national unemployment rates.national delinquency curves. These measures are tidy and convenient, but they tell us remarkably little about the forces that actually push a household into default. National models cannot succeed, because mortgage default risk is primarily driven by local factors, not national influences."
+    },
+    {
+      "t": "p",
+      "html": "The problem is simple: <strong>people live in places, not in national averages.</strong>"
+    },
+    {
+      "t": "img",
+      "src": "/insights/why-mortgage-default-risk-is-local/figure-1.png",
+      "width": 676,
+      "height": 336,
+      "alt": ""
+    },
+    {
+      "t": "caption",
+      "html": "<em>Chicago borrowers in the highlighted zip code experience</em> <strong><em>local</em></strong><em> conditions.</em>"
+    },
+    {
+      "t": "p",
+      "html": "Capozza &amp; coauthors made this point forcefully in the 1990’s, and the evidence has only grown stronger since. Mortgage default is nota national event. It is a profoundly <strong>local</strong> one, shaped by the economic fortunes of neighborhoods, cities, and metropolitan regions."
+    },
+    {
+      "t": "h2",
+      "html": "Local Conditions Drive Borrower Behavior"
+    },
+    {
+      "t": "p",
+      "html": "Borrowers do not experience the “U.S. economy.” They respond to the economy they see from their front porch:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "They lose <em>their</em> job when <em>their</em> employer downsizes — not when the national employment rate ticks up."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "They watch <em>their</em> neighborhood’s home values fall — the national composite."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "They feel the effects of <em>their</em> city’s population inflows or outflows — not national migration trends."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "They confront <em>their</em> local housing supply constraints — not the national construction cycle."
+    },
+    {
+      "t": "p",
+      "html": "Default is almost always triggered by a shock that is local, personal and spatially concentrated:a plant closure, a neighborhood price decline, a weakening rental market, or a shift in local demand."
+    },
+    {
+      "t": "p",
+      "html": "The research shows that even within a single state, default rates can diverge dramatically. A borrower in Detroit and a borrower in Ann Arbor may look identical on paper, but they inhabit different economic universes. The mortgage market is not one national market — it is a mosaic or local markets, each with its own dynamics."
+    },
+    {
+      "t": "h2",
+      "html": "National Models Miss Turning Points"
+    },
+    {
+      "t": "p",
+      "html": "National models fail for the same reason national averages fail to describe cities: <strong>aggregation hides the action.</strong>"
+    },
+    {
+      "t": "p",
+      "html": "When we average local markets together:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "A sharp downturn in one metro is washed out by stability elsewhere"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Early warning signals disappear into the national mean"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Local price cycles are flattened beyond recognition"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Local employment shocks are buried"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Spatial clusters of negative equity vanish"
+    },
+    {
+      "t": "p",
+      "html": "National models are built to detect synchronized national movements. But housing markets rarelymove in unison. The result is predictable: national models miss the turning points that matter most."
+    },
+    {
+      "t": "h2",
+      "html": "Local Markets Are Heterogeneous by Design"
+    },
+    {
+      "t": "p",
+      "html": "Cities differ because their economic foundations differ. The research highlights several structural forces that make local housing markets behave differently:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Housing supply elasticity</strong> varies dramatically across metros"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Industry concentration</strong> creates localized employment risk"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Income volatility</strong> differs across regions and occupations"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Migration flows</strong> reshape demand at the ZIP‑code level"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Price cycles</strong> differ in amplitude and duration"
+    },
+    {
+      "t": "p",
+      "html": "These differences create persistent cross‑market variation in default risk. Two borrowers with identical FICO scores and LTVs can face radically different default probabilities simply because they live in different cities."
+    },
+    {
+      "t": "p",
+      "html": "Urban economics teaches us that place matters. Mortgage performance is no exception."
+    },
+    {
+      "t": "h2",
+      "html": "The Implication: Mortgage Risk Must Be Modeled Locally"
+    },
+    {
+      "t": "p",
+      "html": "Once we acknowledge that default is local, the modeling implications become unavoidable:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "PD models must incorporate <strong>local price cycles</strong>, not national indices"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Surveillance systems must track <strong>local economic indicators</strong>"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Stress scenarios must include <strong>geographically heterogeneous shocks</strong>"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Pricing and credit policy must reflect <strong>local volatility</strong>"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Regulators must monitor <strong>localized pockets of vulnerability</strong>"
+    },
+    {
+      "t": "p",
+      "html": "This is the intellectual foundation for geographically granular risk tools — such as UFA’s <strong>ForeScore</strong> — which quantify neighborhood-level economic resilience and capture the spatial clustering of default risk."
+    },
+    {
+      "t": "h2",
+      "html": "The Big Takeaway"
+    },
+    {
+      "t": "p",
+      "html": "In summary, the research reframes how we think about mortgage risk. The national lens is not merely incomplete — it is misleading. To understand mortgage default, we must understand <strong>local markets</strong>, because that is where the economic forces shaping borrower behavior actually operate."
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

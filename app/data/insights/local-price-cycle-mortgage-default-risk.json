@@ -1,0 +1,285 @@
+{
+  "slug": "local-price-cycle-mortgage-default-risk",
+  "title": "The Local Price Cycle: The Hidden Engine Behind Default Rates",
+  "summary": "Local home price cycles—not national trends—drive equity, negative equity, and default risk, which means mortgage models need local price paths, not national aggregates, to get it right.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Oct 2026",
+  "thumbnail": {
+    "src": "/insights/local-price-cycle-mortgage-default-risk/cover.png",
+    "width": 1536,
+    "height": 1024
+  },
+  "blocks": [
+    {
+      "t": "h2",
+      "html": "Where Mortgage Defaults Will Strike First"
+    },
+    {
+      "t": "p",
+      "html": "For years, a housing shortage did something odd: it protected mortgage investors from high interest rates."
+    },
+    {
+      "t": "p",
+      "html": "Rates rose. Affordability fell. By any normal logic, home prices should have followed. They didn't. Too few homes were for sale, so sellers kept their leverage and prices held firm."
+    },
+    {
+      "t": "p",
+      "html": "That protection is now breaking down - and it's breaking down unevenly."
+    },
+    {
+      "t": "p",
+      "html": "UFA's Residential Supply Index tracks how many existing homes are available for sale, market by market. The map it produces shows a country splitting in two. Supply has rebounded across the South and Mountain West. The Northeast and much of the Midwest remain as tight as ever."
+    },
+    {
+      "t": "img",
+      "src": "/insights/local-price-cycle-mortgage-default-risk/figure-1.png",
+      "width": 634,
+      "height": 376,
+      "alt": ""
+    },
+    {
+      "t": "caption",
+      "html": "For anyone holding mortgage risk, this map is a warning label."
+    },
+    {
+      "t": "p",
+      "html": "The mechanism is simple: supply and demand, the kind you'd sketch on a whiteboard. Ten buyers chasing five houses gives sellers the upper hand. Five buyers facing ten houses does the opposite: homes linger, sellers cut prices, and each lower sale drags down the next appraisal. More supply means lower prices. There's no way around it."
+    },
+    {
+      "t": "h2",
+      "html": "The Link to Credit"
+    },
+    {
+      "t": "p",
+      "html": "And falling prices are exactly what turns a housing problem into a credit problem."
+    },
+    {
+      "t": "p",
+      "html": "Equity is a homeowner's cushion, and it's also the mortgage investor's first line of defense. A borrower who loses a job but owns 30 percent of the house outright can sell it, pay off the loan, and walk away clean. A borrower with no equity has far fewer options. One who owes more than the house is worth has almost none."
+    },
+    {
+      "t": "p",
+      "html": "Follow that logic to its conclusion, and the UFA map becomes a forecast. The South and Mountain West should feel the pressure first, because that's where supply has come back hardest - and where the price cushion protecting lenders is thinnest."
+    },
+    {
+      "t": "p",
+      "html": "The Northeast and Midwest face a different problem entirely. Housing there is still brutally unaffordable, but scarcity keeps propping up prices. That's worth pausing on, because the two problems get confused constantly: bad affordability and falling prices are not the same thing. A market can stay expensive for a long time simply because nobody is building - or because nobody who owns a house is willing to sell it."
+    },
+    {
+      "t": "p",
+      "html": "That distinction should matter more than it currently does to anyone pricing mortgage credit risk."
+    },
+    {
+      "t": "h2",
+      "html": "The Full Picture"
+    },
+    {
+      "t": "p",
+      "html": "The industry's instinct is to watch the borrower - credit score, debt-to-income, loan-to-value, whether they still have a job. All useful. All incomplete. Every mortgage has two sides: a borrower and a house. Watch only the borrower, and you'll miss the risk building on the other side of the ledger."
+    },
+    {
+      "t": "p",
+      "html": "When supply rises, collateral weakens. When collateral weakens, defaults become both more common and more expensive to clean up."
+    },
+    {
+      "t": "h2",
+      "html": "Implication for Mortgage Investors"
+    },
+    {
+      "t": "p",
+      "html": "The next mortgage credit cycle won't hit the whole country at once. It rarely does. The supply map just tells you where to start looking."
+    },
+    {
+      "t": "h2",
+      "html": "<a href=\"https://calendly.com/capozza-ufanet/30min\">Request a Briefing</a>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    },
+    {
+      "t": "p",
+      "html": "The earlier post, \"<a href=\"/insights/why-mortgage-default-risk-is-local\">Why Mortgage Risk Is Local, Not National</a>,\" argued that default is a local phenomenon. This post explains why. Home equity is the fulcrum of borrower behavior, and local price cycles create and destroy it. National averages don't."
+    },
+    {
+      "t": "p",
+      "html": "This is the central insight. Practitioners find it obvious. Yet many models leave it out. Borrowers don't respond to \"the housing market\" in the abstract. They respond to their block, their ZIP code, and the price signals that shape what they expect to happen next."
+    },
+    {
+      "t": "p",
+      "html": "In short: people default locally because they live locally."
+    },
+    {
+      "t": "h2",
+      "html": "Local Appreciation: The Quiet Architect of Stability"
+    },
+    {
+      "t": "p",
+      "html": "When neighborhood prices rise, several reinforcing effects kick in at once:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Equity cushions expand. This reduces both strategic default and the odds that a shock pushes a household underwater."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Refinancing opens up, lowering payments or unlocking liquidity."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Market liquidity improves, so selling becomes a real alternative to falling behind."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Expectations shift. Rising prices start to look like opportunity instead of risk."
+    },
+    {
+      "t": "p",
+      "html": "Even modest appreciation can reshape behavior dramatically. A borrower with a thin equity buffer in a rising neighborhood is not the same economic actor as that same borrower in a stagnant one. Their incentives, constraints, and sense of the future diverge."
+    },
+    {
+      "t": "h2",
+      "html": "Local Depreciation: The Asymmetry of Loss"
+    },
+    {
+      "t": "p",
+      "html": "Price declines trigger the same mechanisms in reverse, but with a twist: losses aren't simply the mirror image of gains. They're more dangerous."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Equity evaporates fast, especially for recent buyers."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Negative equity appears, the single strongest predictor of default."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Refinancing shuts down, trapping borrowers in higher-cost loans."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Liquidity dries up, making distressed sales harder to pull off."
+    },
+    {
+      "t": "p",
+      "html": "Here's the key empirical point: identical percentage declines don't produce identical outcomes."
+    },
+    {
+      "t": "p",
+      "html": "A 10 percent drop in Phoenix, a volatile, boom-prone market, can push a large share of borrowers underwater. The same 10 percent drop in Boston, a tight, supply-constrained market, barely touches accumulated equity."
+    },
+    {
+      "t": "p",
+      "html": "Same shock, different worlds."
+    },
+    {
+      "t": "img",
+      "src": "/insights/local-price-cycle-mortgage-default-risk/figure-2.png",
+      "width": 752,
+      "height": 603,
+      "alt": ""
+    },
+    {
+      "t": "h2",
+      "html": "Negative Equity: A Spatially Clustered Condition"
+    },
+    {
+      "t": "p",
+      "html": "Negative equity doesn't spread like mist across a metro. It clusters like a contagion:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "In neighborhoods with high price volatility"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "In areas with recent construction booms"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "In ZIP codes with high leverage at origination"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "In markets with cyclical employment bases"
+    },
+    {
+      "t": "p",
+      "html": "Two ZIP codes can see the same average price decline and still end up with radically different numbers of underwater borrowers. One neighborhood spirals into distress. The other absorbs the shock and moves on."
+    },
+    {
+      "t": "p",
+      "html": "This is why national HPI measures mislead. They flatten the very distribution of equity losses that determines default."
+    },
+    {
+      "t": "h2",
+      "html": "Nonlinearity: The Cognitive and Economic Pivot Point"
+    },
+    {
+      "t": "p",
+      "html": "One of the research's most important findings is that default behavior is nonlinear:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Default risk rises slowly as equity declines."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "It accelerates as equity nears zero."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "It spikes once borrowers go underwater."
+    },
+    {
+      "t": "p",
+      "html": "This is nonlinear psychology layered onto nonlinear economics. People tolerate small losses. They don't tolerate hopeless ones. A neighborhood that dips slightly into negative equity can see a cascade of defaults, while a similar neighborhood that stays just above water holds steady."
+    },
+    {
+      "t": "p",
+      "html": "Small differences in local price paths produce large differences in outcomes."
+    },
+    {
+      "t": "h2",
+      "html": "Why This Matters for Modern Mortgage Analytics"
+    },
+    {
+      "t": "p",
+      "html": "For anyone building or validating mortgage risk systems, the implications run deep:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "PD models need local price paths, not national aggregates."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Stress tests need to simulate shocks that vary by geography."
+    },
+    {
+      "t": "h2",
+      "html": "<a href=\"https://calendly.com/capozza-ufanet/30min\">Request a Briefing</a>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

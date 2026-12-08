@@ -27,9 +27,10 @@ export type Article = ArticleData & {
   author?: string;
   citation?: string;
   minutes: number;
+  seo?: { title: string; description: string; keywords: string[] };
 };
 
-function readingMinutes(blocks: Block[]) {
+export function readingMinutes(blocks: Block[]) {
   const words = blocks
     .map((block) => ("html" in block ? block.html.replace(/<[^>]+>/g, "") : ""))
     .join(" ")

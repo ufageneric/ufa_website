@@ -1,0 +1,101 @@
+{
+  "slug": "housing-supply-mortgage-default-risk",
+  "title": "America's Housing Market Is Splitting in Two",
+  "summary": "Rising housing supply across the South and Mountain West is eroding the price cushion that protects mortgage lenders. UFA's Residential Supply Index shows where default risk is likely to surface first.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Oct 2026",
+  "thumbnail": {
+    "src": "/insights/housing-supply-mortgage-default-risk/cover.png",
+    "width": 263,
+    "height": 156
+  },
+  "blocks": [
+    {
+      "t": "h2",
+      "html": "Where Mortgage Defaults Will Strike First"
+    },
+    {
+      "t": "p",
+      "html": "For years, a housing shortage did something odd: it protected mortgage investors from high interest rates."
+    },
+    {
+      "t": "p",
+      "html": "Rates rose. Affordability fell. By any normal logic, home prices should have followed. They didn't. Too few homes were for sale, so sellers kept their leverage and prices held firm."
+    },
+    {
+      "t": "p",
+      "html": "That protection is now breaking down - and it's breaking down unevenly."
+    },
+    {
+      "t": "p",
+      "html": "UFA's Residential Supply Index tracks how many existing homes are available for sale, market by market. The map it produces shows a country splitting in two. Supply has rebounded across the South and Mountain West. The Northeast and much of the Midwest remain as tight as ever."
+    },
+    {
+      "t": "img",
+      "src": "/insights/housing-supply-mortgage-default-risk/figure-1.png",
+      "width": 634,
+      "height": 376,
+      "alt": ""
+    },
+    {
+      "t": "caption",
+      "html": "For anyone holding mortgage risk, this map is a warning label."
+    },
+    {
+      "t": "p",
+      "html": "The mechanism is simple: supply and demand, the kind you'd sketch on a whiteboard. Ten buyers chasing five houses gives sellers the upper hand. Five buyers facing ten houses does the opposite: homes linger, sellers cut prices, and each lower sale drags down the next appraisal. More supply means lower prices. There's no way around it."
+    },
+    {
+      "t": "h2",
+      "html": "The Link to Credit"
+    },
+    {
+      "t": "p",
+      "html": "And falling prices are exactly what turns a housing problem into a credit problem."
+    },
+    {
+      "t": "p",
+      "html": "Equity is a homeowner's cushion, and it's also the mortgage investor's first line of defense. A borrower who loses a job but owns 30 percent of the house outright can sell it, pay off the loan, and walk away clean. A borrower with no equity has far fewer options. One who owes more than the house is worth has almost none."
+    },
+    {
+      "t": "p",
+      "html": "Follow that logic to its conclusion, and the UFA map becomes a forecast. The South and Mountain West should feel the pressure first, because that's where supply has come back hardest - and where the price cushion protecting lenders is thinnest."
+    },
+    {
+      "t": "p",
+      "html": "The Northeast and Midwest face a different problem entirely. Housing there is still brutally unaffordable, but scarcity keeps propping up prices. That's worth pausing on, because the two problems get confused constantly: bad affordability and falling prices are not the same thing. A market can stay expensive for a long time simply because nobody is building - or because nobody who owns a house is willing to sell it."
+    },
+    {
+      "t": "p",
+      "html": "That distinction should matter more than it currently does to anyone pricing mortgage credit risk."
+    },
+    {
+      "t": "h2",
+      "html": "The Full Picture"
+    },
+    {
+      "t": "p",
+      "html": "The industry's instinct is to watch the borrower - credit score, debt-to-income, loan-to-value, whether they still have a job. All useful. All incomplete. Every mortgage has two sides: a borrower and a house. Watch only the borrower, and you'll miss the risk building on the other side of the ledger."
+    },
+    {
+      "t": "p",
+      "html": "When supply rises, collateral weakens. When collateral weakens, defaults become both more common and more expensive to clean up."
+    },
+    {
+      "t": "h2",
+      "html": "Implication for Mortgage Investors"
+    },
+    {
+      "t": "p",
+      "html": "The next mortgage credit cycle won't hit the whole country at once. It rarely does. The supply map just tells you where to start looking."
+    },
+    {
+      "t": "h2",
+      "html": "<a href=\"https://calendly.com/capozza-ufanet/30min\">Request a Briefing</a>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

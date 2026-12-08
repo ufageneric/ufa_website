@@ -1,0 +1,197 @@
+{
+  "slug": "credit-scores-location-mortgage-risk",
+  "title": "Two Signals Are Better Than One: Why ForeScore Complements Credit Scores",
+  "summary": "Borrowers with identical credit scores can carry up to five times the default risk depending on where they live.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Oct 2026",
+  "thumbnail": {
+    "src": "/insights/credit-scores-location-mortgage-risk/cover.png",
+    "width": 1920,
+    "height": 1638
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "Every mortgage investor faces the same question: Two borrowers have identical credit scores. Which loan is safer?"
+    },
+    {
+      "t": "p",
+      "html": "Answering that question well means looking at <strong>ForeScore</strong>, credit score, and mortgage risk together, rather than treating credit history as the whole story."
+    },
+    {
+      "t": "p",
+      "html": "Conventional mortgage valuation has no satisfactory answer. A credit score summarizes a borrower’s financial history, but it says remarkably little about the economic environment in which that borrower must repay a mortgage. It cannot tell whether local employment is strengthening or weakening, whether housing markets are becoming more resilient or more fragile, or whether neighborhood conditions make mortgage distress more — or less — likely."
+    },
+    {
+      "t": "p",
+      "html": "That omission matters because mortgages do not default in isolation. They default in places where people work, buy homes, experience recessions, and confront unexpected economic shocks."
+    },
+    {
+      "t": "p",
+      "html": "<strong>ForeScore</strong> was developed to measure those missing dimensions."
+    },
+    {
+      "t": "p",
+      "html": "The question, therefore, is not whether <strong>ForeScore</strong> predicts mortgage performance. It does. The more important question is whether it captures information that the credit score does not already contain."
+    },
+    {
+      "t": "p",
+      "html": "The answer appears in the data."
+    },
+    {
+      "t": "h2",
+      "html": "Looking at Mortgage Risk in Two Dimensions"
+    },
+    {
+      "t": "p",
+      "html": "To examine the relationship between borrower credit quality and local economic conditions, we grouped a random sample of 47,000 mortgage originations into twenty-five categories based on two variables: average credit score and <strong>ForeScore</strong>. We then observed mortgage performance over the following seven years."
+    },
+    {
+      "t": "p",
+      "html": "The resulting pattern is remarkably clear."
+    },
+    {
+      "t": "p",
+      "html": "Table 1 reveals an almost textbook example of complementary information. Read down any column and borrowers with similar credit scores experience dramatically different default rates as <strong>ForeScore</strong> changes. Read across any row and higher credit scores consistently reduce defaults within every <strong>ForeScore</strong> category."
+    },
+    {
+      "t": "p",
+      "html": "Neither variable subsumes the other. Each explains variation that the other leaves unexplained."
+    },
+    {
+      "t": "p",
+      "html": "This table illustrates how credit scores and <strong>ForeScore</strong> jointly separate mortgage loans into well-defined risk categories. Rows compare borrowers with similar <strong>ForeScores</strong> across different credit scores. Columns compare borrowers with similar credit scores across different <strong>ForeScores</strong>. The data are based on a random sample of 47,000 mortgage originations with realized defaults observed over the subsequent seven years."
+    },
+    {
+      "t": "img",
+      "src": "/insights/credit-scores-location-mortgage-risk/figure-1.png",
+      "width": 1920,
+      "height": 1638,
+      "alt": ""
+    },
+    {
+      "t": "p",
+      "html": "The table is worth studying carefully because it illustrates a simple but powerful idea: mortgage risk has two dimensions. One reflects the borrower’s financial history. The other reflects the economic resilience of the place where that borrower lives."
+    },
+    {
+      "t": "p",
+      "html": "Ignoring either dimension leaves important information on the table."
+    },
+    {
+      "t": "h2",
+      "html": "Borrowers with the Same Credit Score Are Not Equally Risky"
+    },
+    {
+      "t": "p",
+      "html": "The clearest illustration comes from borrowers whose average credit score is 674"
+    },
+    {
+      "t": "p",
+      "html": "Traditional valuation treats these borrowers as broadly comparable. Yet their realized default rates range from only 2 percent in the strongest <strong>ForeScore</strong> locations to 14 percent in the weakest — a nearly seven-fold difference."
+    },
+    {
+      "t": "p",
+      "html": "Their credit histories are essentially the same."
+    },
+    {
+      "t": "p",
+      "html": "Their local economies are not."
+    },
+    {
+      "t": "p",
+      "html": "Those differences cannot be explained by credit scores because the credit scores are already held constant. They arise from local economic conditions that influence whether households can continue making mortgage payments when adversity strikes."
+    },
+    {
+      "t": "p",
+      "html": "Strong labor markets, resilient housing demand, and stable neighborhoods provide borrowers with more opportunities to avoid default. Weak local economies do the opposite. <strong>ForeScore</strong> measures those forward-looking conditions."
+    },
+    {
+      "t": "p",
+      "html": "This is precisely what one hopes to see from a complementary risk measure. If two variables always rank loans identically, one adds little value. But when one meaningfully reorders loans that the other treats as equivalent, it contributes genuinely new information."
+    },
+    {
+      "t": "p",
+      "html": "<strong>ForeScore</strong> does exactly that."
+    },
+    {
+      "t": "h2",
+      "html": "Credit Scores Still Matter"
+    },
+    {
+      "t": "p",
+      "html": "The relationship also works in the opposite direction."
+    },
+    {
+      "t": "p",
+      "html": "Holding <strong>ForeScore</strong> constant, mortgage defaults decline steadily as credit scores improve. Even within the highest-risk <strong>ForeScore</strong> group, realized defaults fall from 29 percent among the weakest-credit borrowers to only 4 percent among borrowers with the strongest credit histories."
+    },
+    {
+      "t": "p",
+      "html": "Credit quality remains one of the most powerful predictors of mortgage performance ever developed."
+    },
+    {
+      "t": "p",
+      "html": "<strong>ForeScore</strong> does not replace the credit score. It complements it."
+    },
+    {
+      "t": "p",
+      "html": "The two measures capture different dimensions of mortgage risk. Credit scores summarize the borrower’s demonstrated willingness and ability to repay based on past behavior. <strong>ForeScore</strong> summarizes the economic environment in which that repayment must occur."
+    },
+    {
+      "t": "p",
+      "html": "Together they produce a more complete assessment than either can alone."
+    },
+    {
+      "t": "h2",
+      "html": "Why This Matters"
+    },
+    {
+      "t": "p",
+      "html": "These findings have practical implications for every stage of mortgage investing."
+    },
+    {
+      "t": "p",
+      "html": "When investors rely exclusively on credit scores, they inevitably group together loans whose realized risks differ substantially. The result is systematic mispricing. Safer loans subsidize riskier ones. Loss reserves become less accurate. Capital is allocated less efficiently. Creditworthy borrowers may even be declined because they belong to broad credit categories that conceal important differences."
+    },
+    {
+      "t": "p",
+      "html": "Adding <strong>ForeScore</strong> improves risk segmentation by distinguishing borrowers who appear identical through the narrow lens of credit history but face very different economic futures."
+    },
+    {
+      "t": "p",
+      "html": "Better segmentation leads directly to better pricing, more accurate reserve estimates, stronger portfolio surveillance, and more disciplined risk management."
+    },
+    {
+      "t": "p",
+      "html": "Perhaps most important, it allows investors to identify profitable lending opportunities that conventional models overlook while avoiding risks that traditional credit measures underestimate."
+    },
+    {
+      "t": "p",
+      "html": "Finance advances by measuring risk more accurately."
+    },
+    {
+      "t": "p",
+      "html": "Credit scores represented one of the great innovations in consumer finance because they transformed millions of individual borrowing histories into reliable forecasts of repayment."
+    },
+    {
+      "t": "p",
+      "html": "<strong>ForeScore</strong> extends that same logic."
+    },
+    {
+      "t": "p",
+      "html": "Rather than replacing the credit score, it measures something the credit score was never designed to capture: the economic resilience of the places where mortgages are repaid."
+    },
+    {
+      "t": "p",
+      "html": "The evidence suggests that both signals matter."
+    },
+    {
+      "t": "p",
+      "html": "Together they provide a substantially more complete picture of mortgage risk than either can provide alone."
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "forescore-mortgage-risk-assessment",
+  "title": "ForeScore: A New Frontier in Mortgage Risk Assessment",
+  "summary": "Applying ForeScore to a 37-million-loan mortgage dataset improved pool valuation by up to 380 basis points.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Oct 2026",
+  "thumbnail": {
+    "src": "/insights/forescore-mortgage-risk-assessment/cover.png",
+    "width": 2160,
+    "height": 2160
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "Housing markets have always been shaped by geography, but in today’s economy the divergence across American metros has become impossible to ignore. Some regions—Texas and Florida among them—are experiencing sharp corrections, while others continue their long ascent. These patterns are not random noise; they reflect the deep and durable forces that shape cities, migration, and economic opportunity. And as these forces intensify, the traditional tools of credit risk assessment are showing their age."
+    },
+    {
+      "t": "h2",
+      "html": "Why Place Matters More Than Ever"
+    },
+    {
+      "t": "p",
+      "html": "In this environment, <strong>UFA’s ForeScores</strong> represent something rare in finance: a genuinely new source of predictive power, grounded not in borrower psychology but in the structural realities of place."
+    },
+    {
+      "t": "p",
+      "html": "Across the world, lenders have long understood that geography encodes information about economic resilience. In countries such as India — where credit scores are sparse or inconsistent — place-based metrics are not a luxury but a necessity. What is striking in UFA’s recent analysis is that even in the data-rich U.S. mortgage market, <strong>ForeScores rival credit scores in their economic importance</strong> and surpass them in statistical precision."
+    },
+    {
+      "t": "p",
+      "html": "This should not surprise us. Credit scores can be gamed; neighborhoods cannot. Borrowers may rearrange their finances in anticipation of a loan, but they cannot easily alter the labor market, housing supply elasticity, or economic dynamism of the place they live. ForeScores capture these structural forces — forces that urban economists have documented for decades."
+    },
+    {
+      "t": "h2",
+      "html": "The Experiment: 37 Million Loans, One Clear Result"
+    },
+    {
+      "t": "p",
+      "html": "UFA examined an extraordinary dataset: <strong>37 million mortgage loans</strong> originated between 2000 and 2007. Using standard static default models, most loans appeared sound. Yet a deeper valuation revealed amore sobering truth: <strong>38% of these loans were unprofitable</strong> once realistic default risk was accounted for."
+    },
+    {
+      "t": "img",
+      "src": "/insights/forescore-mortgage-risk-assessment/figure-1.png",
+      "width": 2160,
+      "height": 2160,
+      "alt": ""
+    },
+    {
+      "t": "p",
+      "html": "Introducing ForeScores required no exotic machinery. Simply multiplying existing default estimates by the indexed ForeScore — raising risk in fragile markets, lowering it in resilient ones—was enough to reprice <strong>a quarter of the unprofitable loans</strong>. The share of unprofitable loans fell from <strong>38%</strong> to <strong>29%</strong>, and the value of a typical billion‑dollar pool rose by <strong>130 bps</strong>."
+    },
+    {
+      "t": "p",
+      "html": "In a world where basis points matter, this is not a rounding error. It is a material improvement in the accuracy of risk assessment."
+    },
+    {
+      "t": "h2",
+      "html": "Going Deeper: ForeScore Innovations"
+    },
+    {
+      "t": "p",
+      "html": "Of course, the geography of risk is not static. Markets evolve, and risk evolves with them. UFA’s <strong>ForeScore</strong> suite incorporates this dynamic reality by adjusting for market risk and modeling future defaults using competing hazards methods. These tools acknowledge a fundamental truth: riskier loans carry more systematic exposure and should be discounted accordingly."
+    },
+    {
+      "t": "p",
+      "html": "When these innovations are fully applied, the results are even more striking:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>38% of loans are repriced</strong>"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Pool value increases by 380 bps</strong>"
+    },
+    {
+      "t": "p",
+      "html": "This is the kind of improvement that comes not from tinkering at the margins but from understanding the underlying mechanics of the system."
+    },
+    {
+      "t": "h2",
+      "html": "The Takeaway"
+    },
+    {
+      "t": "p",
+      "html": "Credit scores transformed lending decades ago by quantifying borrower behavior. <strong>ForeScores represent the next leap</strong>, quantifying the structural forces of place with greater precision and far less susceptibility to manipulation. They are especially valuable in markets where credit data is thin, but even in the U.S. they provide a stabilizing lens through which to view increasingly volatile housing dynamics."
+    },
+    {
+      "t": "p",
+      "html": "As mortgage markets fragment and regional fortunes diverge, lenders need tools that reflect the real geography of risk. <strong>UFA’s ForeScores offer exactly that: a scalable, empirically grounded framework for smarter, more resilient lending decisions.</strong>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

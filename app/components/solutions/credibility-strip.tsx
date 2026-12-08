@@ -1,13 +1,19 @@
-const items = [
+const credibility = [
   { figure: "Since 2006", label: "Supporting Fitch Ratings’ mortgage credit risk analytics" },
   { figure: "1990", label: "Founded on academic mortgage research" },
   { figure: "30 years", label: "Life-of-loan forecast horizon" },
   { figure: "ZIP-level", label: "Matched by ZIP code and origination date" },
 ];
 
-export function CredibilityStrip() {
+export function CredibilityStrip({
+  items = credibility,
+  label = "Institutional credibility",
+}: {
+  items?: { figure: string; label: string }[];
+  label?: string;
+}) {
   return (
-    <section aria-label="Institutional credibility" className="border-y border-line">
+    <section aria-label={label} className="border-y border-line">
       <dl className="mx-auto grid max-w-[1120px] grid-cols-2 px-5 sm:px-8 lg:grid-cols-4">
         {items.map((item, index) => (
           <div

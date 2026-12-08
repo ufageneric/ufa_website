@@ -1,0 +1,155 @@
+{
+  "slug": "property-taxes-housing-cycle",
+  "title": "Property Taxes Pour Fuel on the Housing Cycle",
+  "summary": "Falling millage rates and rising home prices feed each other, turning the property tax from a stable cost into an accelerator of the housing cycle.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Nov 2026",
+  "thumbnail": {
+    "src": "/insights/property-taxes-housing-cycle/cover.png",
+    "width": 793,
+    "height": 460
+  },
+  "blocks": [
+    {
+      "t": "h2",
+      "html": "Why falling millage rates can amplify housing booms and deepen busts"
+    },
+    {
+      "t": "p",
+      "html": "Most people think of the property tax as a dull, stable partof owning a home. It isn’t. In the housing market, it behaves more like anaccelerator."
+    },
+    {
+      "t": "p",
+      "html": "Consider the past decade. Across the 50 states and DC, realhouse prices rose about 40% from 2015 to 2025. Over the same years, the averageproperty tax millage rate fell from 1.48% to 1.20%."
+    },
+    {
+      "t": "img",
+      "src": "/insights/property-taxes-housing-cycle/figure-1.png",
+      "width": 793,
+      "height": 460,
+      "alt": ""
+    },
+    {
+      "t": "caption",
+      "html": "Figure 1. Average real house price index (left scale) and average property tax millage rate (right scale), 50 states and DC, 2015–2025."
+    },
+    {
+      "t": "p",
+      "html": "Is this a coincidence? We don’t think so. In this post we lay out why falling millage rates and rising prices go together, show that eachone predicts the other in the data, and explain why this matters for anyone wholends against, invests in, or forecasts house prices."
+    },
+    {
+      "t": "h2",
+      "html": "How budgets set the tax rate"
+    },
+    {
+      "t": "p",
+      "html": "Local governments don’t start with a tax rate. They startwith a budget, and the rate is whatever it takes to fund it. When home valuesclimb, a smaller rate raises the same money. Many states go further. Rollbackrules and assessment caps require rates to fall as assessed values rise. Sorising prices bring falling millage, almost by design."
+    },
+    {
+      "t": "h2",
+      "html": "How the tax rate sets the price"
+    },
+    {
+      "t": "p",
+      "html": "Now look at it from the buyer’s side. A home’s pricereflects what it costs to own. Mortgage interest, maintenance and propertytaxes are all part of that bill. Economists call the total the user cost ofhousing. Cut the tax, and the user cost falls. Buyers take the savings andspend it on more house. Prices rise again."
+    },
+    {
+      "t": "p",
+      "html": "The effect is not small. Suppose the user cost of a home isabout 6.5% of its value each year. Then a permanent cut of one percentage pointin the tax rate should raise the price by roughly 15%. Even the modest declinesof the past decade matter at that scale."
+    },
+    {
+      "t": "h2",
+      "html": "What the data show"
+    },
+    {
+      "t": "p",
+      "html": "We tested both links with a panel of the 50 states and DCfrom 2015 to 2025. Each regression includes state and year fixed effects. Theyear effects remove anything common to the whole country, such as mortgagerates and inflation, so the results compare states with each other. We smoothedmillage rates over three years to remove one-time spikes."
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Lower millage raises prices.</strong> We regressed the level of real house prices on last year’s millage rate. A state with millage 0.1 point lower has real prices about 0.9% higher (p &lt; 0.01). The average decline over the decade implies real prices roughly 2.5% higher. The estimate is a large share of what the user-cost model predicts. If assessed values sit below market values, as they often do, it is closer still"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "<strong>Higher prices lower millage.</strong> Ten points of extra real price growth is followed by a millage cut of about 0.06 points the next year (p &lt; 0.05)."
+    },
+    {
+      "t": "p",
+      "html": "Both results use last year’s values to predict this year’s. The timing runs the way the story says it should."
+    },
+    {
+      "t": "h2",
+      "html": "A loop, not a line"
+    },
+    {
+      "t": "p",
+      "html": "Put the two links together and you get a feedbackloop:"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Prices rise"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Millage falls to hold revenue steady"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Owning gets cheaper"
+    },
+    {
+      "t": "li",
+      "list": "ul",
+      "html": "Prices rise further"
+    },
+    {
+      "t": "p",
+      "html": "The loop runs in reverse too, and that is the worrying part. When prices fall, localities raise millage to protect revenue. Ownership costsgo up just when households and markets are weakest. A tax that should steadythe market ends up adding to the swing."
+    },
+    {
+      "t": "p",
+      "html": "Economists usually praise the property tax as a stablesource of local revenue. Stable for the treasury, perhaps. For the housingmarket, it is procyclical. It amplifies booms and deepens busts."
+    },
+    {
+      "t": "h2",
+      "html": "Why it matters for lenders and investors"
+    },
+    {
+      "t": "p",
+      "html": "A mortgage is a bet on the collateral. Anything that makeshouse prices swing harder raises the risk in a loan portfolio. That risk isuneven across places, because rollback rules, assessment practices and budgetpressures differ from state to state and town to town."
+    },
+    {
+      "t": "p",
+      "html": "Models that treat property taxes as a fixed cost will missthis. They will understate how far prices can run up in a boom and how far theycan fall in a bust. For credit risk, loss forecasting and stress testing, theproperty tax belongs in the model as a moving part."
+    },
+    {
+      "t": "h2",
+      "html": "Why it matters for policy"
+    },
+    {
+      "t": "p",
+      "html": "Rate-rollback rules and assessment caps are sold as protection for homeowners. They may also be quietly fueling the cycles that hurt homeowners most. Policymakers who want steadier housing markets should look at how their tax rules respond when prices move."
+    },
+    {
+      "t": "h3",
+      "html": "About the data"
+    },
+    {
+      "t": "p",
+      "html": "House prices are annual state-level real house price indexes. Millage rates are average state property tax millage rates. The capitalization estimate regresses 100 × ln(real house price) on the prior year’s three-year median millage rate, with state and year fixed effects and standard errors clustered by state (coefficient −8.9, s.e. 3.2). The feedback estimate regresses the change in smoothed millage on the prior year’s real price growth, with the same controls (coefficient −0.006, p = 0.04)."
+    },
+    {
+      "t": "h2",
+      "html": "<a href=\"https://calendly.com/capozza-ufanet/30min\">Request a Briefing</a>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "rising-mortgage-rates-default-risk",
+  "title": "Bad News for New Loans, Good News for Old Ones",
+  "summary": "Rising mortgage rates increase default risk for new loans while protecting older vintages, reshaping portfolio risk and CECL reserves.",
+  "author": "Dennis R. Capozza, PhD",
+  "date": "Nov 2026",
+  "thumbnail": {
+    "src": "/insights/rising-mortgage-rates-default-risk/cover.png",
+    "width": 1430,
+    "height": 809
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "html": "Mortgage rates have risen almost a full percentage point since July. Most commentary treats that as one piece of news. For mortgage risk, it is two pieces: bad news for loans made today, and good news for loans made a few years ago."
+    },
+    {
+      "t": "h2",
+      "html": "Rising Mortgage Rates and Default Risk Across Loan Vintages"
+    },
+    {
+      "t": "p",
+      "html": "Start with new loans. The average household already could not afford the average home, and higher rates make that worse. Buyers who stretch to buy now carry large payments relative to their incomes. That leaves little room for an ordinary setback, such as a layoff, a divorce or a medical bill."
+    },
+    {
+      "t": "p",
+      "html": "At the same time, houses are losing value. Since 2023, most repeat-sales indexes have risen more slowly than inflation, so in real terms prices are falling. UFA's models expect most of the needed adjustment in housing to come this way over the next five years. Falling real prices erode the equity cushion that lets a troubled borrower sell rather than default."
+    },
+    {
+      "t": "p",
+      "html": "Put those together and the risk on new loans rises. UFA's National Default Risk Index scores each new mortgage at origination, holding the borrower and the loan constant. It rose to 138 this October, 38% above our 1990s baseline."
+    },
+    {
+      "t": "p",
+      "html": "Now consider old loans. A homeowner who refinanced at 3% in 2021 owns something valuable: a loan far below today's rates. On a $300,000 balance, that loan costs about $1,265 a month. The same loan at 7.4% would cost about $2,077. A borrower must be in deep trouble to give up an $812 monthly discount. Most of these owners also gained large equity cushions in the pandemic price boom. Their default rates will stay very low."
+    },
+    {
+      "t": "p",
+      "html": "So the same rise in rates pushes risk in opposite directions, depending on when a loan was made. In a mortgage book, risk is shifting from the older vintages to the newest ones. ICE reports that loans made since 2022 already account for nearly half of completed foreclosure sales. Mortgages default most often in years three to five, and the newest vintages have not reached that window yet. Defaults and foreclosures will climb for several years."
+    },
+    {
+      "t": "h2",
+      "html": "Geographic Mortgage Risk and Implications for CECL Reserves"
+    },
+    {
+      "t": "p",
+      "html": "Place matters too. Some local markets have already seen prices fall 15 to 20 percent, while others are still rising. Two loans made in the same month can carry very different risk, depending on where the house sits."
+    },
+    {
+      "t": "p",
+      "html": "For anyone setting CECL reserves, the lesson is simple. A model that averages across vintages, or across the country, will miss this shift. The risk of a loan turns on two facts every lender already records: when it was made and where. ForeScore scores both, by ZIP code and origination date, and this quarter's scores reflect both effects."
+    },
+    {
+      "t": "p",
+      "html": "Want to see where your own book stands? We'll score a sample loan file for free. Contact us at <a href=\"https://calendly.com/capozza-ufanet/30min?month=2026-12\">https://calendly.com/capozza-ufanet/30min?month=2026-12</a>"
+    },
+    {
+      "t": "p",
+      "html": "© 2026 University Financial Associates LLC"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ export type Solution = {
   close: { heading: string; body: string };
 };
 
-const blog = "https://ufanet.com/blog";
+const blog = "/insights";
 
 export const solutions: Solution[] = [
   {
@@ -92,7 +92,7 @@ export const solutions: Solution[] = [
       finding:
         "Applying ForeScore to a 37-million-loan mortgage dataset improved pool valuation by up to 380 basis points.",
       source: "ForeScore: A New Frontier in Mortgage Risk Assessment",
-      href: `${blog}/forescore-a-new-frontier`,
+      href: `${blog}/forescore-mortgage-risk-assessment`,
     },
     insights: [
       {
@@ -174,7 +174,7 @@ export const solutions: Solution[] = [
       finding:
         "Borrowers with identical credit scores can carry up to five times the default risk depending on where they live.",
       source: "Two Signals Are Better Than One: Why ForeScore Complements Credit Scores",
-      href: `${blog}/two-signals-are-better-than-one`,
+      href: `${blog}/credit-scores-location-mortgage-risk`,
     },
     insights: [
       {
@@ -270,7 +270,7 @@ export const solutions: Solution[] = [
       {
         title: "Why Mortgage Default Risk is Local, Not National",
         body: "Mortgage default is a local event, and models built on national averages miss the risks that matter most.",
-        href: `${blog}/why-mortgage-risk-is-local`,
+        href: `${blog}/why-mortgage-default-risk-is-local`,
       },
     ],
     close: {
@@ -341,13 +341,13 @@ export const solutions: Solution[] = [
       finding:
         "Scoring 59 mortgage pools from 2006–07, UFA found local economic risk of 1.7 to 3.7 times the 1990s loss rate.",
       source: "Diversified is Not the Same as Safe",
-      href: `${blog}/diversified-is-not-the-same-as-safe`,
+      href: `${blog}/mortgage-pool-diversification-risk`,
     },
     insights: [
       {
         title: "ForeScore: A New Frontier in Mortgage Risk Assessment",
         body: "Applying ForeScore to a 37-million-loan mortgage dataset improved pool valuation by up to 380 basis points.",
-        href: `${blog}/forescore-a-new-frontier`,
+        href: `${blog}/forescore-mortgage-risk-assessment`,
       },
       {
         title: "Your Loss History Comes From the Safest Decade on Record",
@@ -435,12 +435,12 @@ export const solutions: Solution[] = [
       {
         title: "Prices Make Promises: Can House Prices Keep Theirs?",
         body: "Buyers still expect prices to rise as fast as before while household growth slows. The gap is a mortgage risk concentrated in supply-constrained markets.",
-        href: `${blog}/house-price-grwoth-expectations`,
+        href: `${blog}/house-price-growth-expectations`,
       },
       {
         title: "Property Taxes Pour Fuel on the Housing Cycle",
         body: "Falling millage rates and rising home prices feed each other, turning the property tax into an accelerator of the housing cycle.",
-        href: `${blog}/property-taxes-fuel-housing-cycle`,
+        href: `${blog}/property-taxes-housing-cycle`,
       },
     ],
     close: {
@@ -519,7 +519,7 @@ export const solutions: Solution[] = [
       {
         title: "Diversified is Not the Same as Safe",
         body: "Big mortgage pools look diversified, but borrowers in the same town struggle together when the local economy turns.",
-        href: `${blog}/diversified-is-not-the-same-as-safe`,
+        href: `${blog}/mortgage-pool-diversification-risk`,
       },
     ],
     close: {
