@@ -38,28 +38,23 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link className="hover:text-foreground" href="/solutions">
+                Solutions
+              </Link>
+            </li>
+            <li>
               <Link className="hover:text-foreground" href="/research">
                 Research
               </Link>
             </li>
             <li>
-              <Link className="hover:text-foreground" href="/blog">
-                Blog
+              <Link className="hover:text-foreground" href="/insights">
+                Insights
               </Link>
             </li>
             <li>
-              <Link className="hover:text-foreground" href="/#lookup">
-                Look up a ZIP code
-              </Link>
-            </li>
-            <li>
-              <Link className="hover:text-foreground" href="/contact">
-                Talk to us
-              </Link>
-            </li>
-            <li>
-              <Link className="hover:text-foreground" href="/sign-in">
-                Sign in
+              <Link className="hover:text-foreground" href="/about">
+                About Us
               </Link>
             </li>
           </ul>

@@ -6,8 +6,10 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "/forescore", label: "ForeScore" },
+  { href: "/solutions", label: "Solutions" },
   { href: "/research", label: "Research" },
-  { href: "/blog", label: "Blog" },
+  { href: "/insights", label: "Insights" },
+  { href: "/about", label: "About Us" },
 ];
 
 export function SiteHeader() {
@@ -36,14 +38,16 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               aria-current={pathname === link.href ? "page" : undefined}
-              className={`text-[15px] transition-colors hover:text-foreground ${
-                pathname === link.href ? "text-foreground" : "text-foreground/70"
+              className={`whitespace-nowrap text-[15px] transition-colors hover:text-foreground ${
+                pathname === link.href || pathname.startsWith(`${link.href}/`)
+                  ? "text-foreground"
+                  : "text-foreground/70"
               }`}
             >
               {link.label}
@@ -66,7 +70,7 @@ export function SiteHeader() {
           </Link>
           <button
             type="button"
-            className="inline-flex h-9 w-9 items-center justify-center text-foreground md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center text-foreground lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((value) => !value)}
@@ -84,7 +88,7 @@ export function SiteHeader() {
       {open ? (
         <nav
           id="mobile-nav"
-          className="border-t border-line bg-background px-5 py-4 md:hidden"
+          className="border-t border-line bg-background px-5 py-4 lg:hidden"
           aria-label="Mobile"
         >
           <ul className="flex flex-col">

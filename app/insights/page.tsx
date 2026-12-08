@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SiteShell } from "../components/site-shell";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "Insights",
   description: "Notes on geographic mortgage risk and how institutions use ForeScore.",
 };
 
@@ -28,11 +28,11 @@ const notes = [
   },
 ];
 
-export default function BlogPage() {
+export default function InsightsPage() {
   return (
     <SiteShell>
       <article className="mx-auto max-w-[1120px] px-5 py-16 sm:px-8 sm:py-24">
-        <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">Blog</p>
+        <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">Insights</p>
         <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.1] tracking-[0.004em] text-balance sm:text-5xl">
           Notes on geographic mortgage risk.
         </h1>
