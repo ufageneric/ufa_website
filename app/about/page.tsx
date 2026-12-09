@@ -141,15 +141,15 @@ export default function AboutPage() {
           <div className="bg-card p-8 sm:p-10">
             <p className="eyebrow uppercase text-muted">Ann Arbor, Michigan</p>
             <p className="mt-6 font-serif text-3xl leading-tight">
-              555 East William Street
+              206 South Fifth Ave
               <br />
-              Suite 101
+              Suite 195
               <br />
               Ann Arbor, MI 48104
             </p>
             <p className="mt-6 text-base leading-8 text-muted">
-              <a className="hover:text-foreground" href="tel:+17349983314">
-                (734) 998-3314
+              <a className="hover:text-foreground" href="tel:+17349957172">
+                (734) 995-7172
               </a>
               <br />
               <a className="hover:text-foreground" href="mailto:info@ufanet.com">

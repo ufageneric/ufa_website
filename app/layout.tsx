@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s · UFA",
   },
   description:
-    "ZIP-level default, prepayment and home-value forecasts for every loan — built on 35 years of mortgage research.",
+    "ZIP-level default and prepayment indices for every loan — built on 35 years of mortgage research.",
   applicationName: siteName,
   openGraph: { type: "website", siteName, locale: "en_US" },
   twitter: { card: "summary_large_image" },

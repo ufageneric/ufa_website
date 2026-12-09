@@ -40,8 +40,8 @@ export default function ContactPage() {
                 Phone
               </dt>
               <dd className="mt-1">
-                <a className="underline decoration-line underline-offset-4" href="tel:+17349983314">
-                  (734) 998-3314
+                <a className="underline decoration-line underline-offset-4" href="tel:+17349957172">
+                  (734) 995-7172
                 </a>
               </dd>
             </div>
@@ -50,7 +50,7 @@ export default function ContactPage() {
                 Office
               </dt>
               <dd className="mt-1 text-muted">
-                555 East William Street, Suite 101
+                206 South Fifth Ave, Suite 195
                 <br />
                 Ann Arbor, MI 48104
               </dd>

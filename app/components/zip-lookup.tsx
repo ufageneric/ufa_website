@@ -20,7 +20,7 @@ const months = [
 
 const years = Array.from({ length: 2026 - 1990 + 1 }, (_, index) => 2026 - index);
 
-const measures = [
+const homeMeasures = [
   {
     title: "Default risk",
     body: "How likely loans from that place and time are to go bad.",
@@ -29,13 +29,21 @@ const measures = [
     title: "Prepayment risk",
     body: "How fast they’ll pay off or refinance.",
   },
+];
+
+const productMeasures = [
   {
-    title: "Home value outlook",
-    body: "Where collateral values are headed.",
+    title: "Default risk",
+    body: "Life of loan, historical and prospective geographic default indices.",
+  },
+  {
+    title: "Prepayment risk",
+    body: "Life of loan, historical and prospective geographic prepayment indices.",
   },
 ];
 
-export function ZipLookup() {
+export function ZipLookup({ variant = "home" }: { variant?: "home" | "product" }) {
+  const measures = variant === "product" ? productMeasures : homeMeasures;
   const [zip, setZip] = useState("");
   const [month, setMonth] = useState("");
   const [year, setYear] = useState("");
@@ -146,11 +154,9 @@ export function ZipLookup() {
             This reading is available under license.
           </h3>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-muted">
-            Enter a ZIP code and origination date and ForeScore returns forward-looking
-            indices for the life of the loan, with the historical record and the
-            economic and environmental indicators behind them.
+            Enter a ZIP code and origination date and ForeScore returns six indices: default and prepayment for life of loan, historical and prospective perspectives.
           </p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          <ul className={`mt-6 grid gap-4 ${"sm:grid-cols-2"}`}>
             {measures.map((measure) => (
               <li key={measure.title} className="border-t border-line pt-3">
                 <p className="text-sm font-medium">{measure.title}</p>

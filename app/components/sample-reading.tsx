@@ -11,12 +11,6 @@ const readings = [
     note: "Below the base of 100",
     width: "54%",
   },
-  {
-    label: "Home value outlook",
-    value: "94",
-    note: "Below the base of 100",
-    width: "59%",
-  },
 ];
 
 export function SampleReading() {
@@ -31,7 +25,7 @@ export function SampleReading() {
       <div className="px-5 py-6 sm:px-6">
         <p className="font-mono text-xs tracking-wide text-muted">48104 · March 2006</p>
         <p className="mt-2 font-serif text-[1.65rem] leading-none tracking-tight">
-          Illustrative reading
+          Illustrative value
         </p>
         <p className="mt-3 text-sm leading-6 text-muted">
           Not a live score. Live indices are licensed.
@@ -54,7 +48,7 @@ export function SampleReading() {
         </dl>
       </div>
       <div className="border-t border-line px-5 py-3 text-[11px] uppercase tracking-[0.14em] text-muted sm:px-6">
-        Life of loan · Historical · Prospective
+        Default · Prepayment · Base 100%
       </div>
     </figure>
   );

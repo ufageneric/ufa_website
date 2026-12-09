@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { DefaultMap } from "./components/default-map";
 import { MeasureMark } from "./components/measure-mark";
@@ -6,6 +7,7 @@ import { SiteShell } from "./components/site-shell";
 import { StateTicker } from "./components/state-ticker";
 import { SolutionIcon } from "./components/solution-icon";
 import { ZipLookup } from "./components/zip-lookup";
+import { insights } from "./data/insights";
 import { solutions } from "./data/solutions";
 
 const comparison = [
@@ -16,54 +18,70 @@ const comparison = [
 
 const accessRows = [
   "Best for",
-  "Geographic coverage",
-  "Data access",
-  "Origination dates",
-  "Risk measures",
+  "Coverage",
+  "Delivery",
+  "Perspectives",
+  "Use",
 ] as const;
 
 const accessOptions = [
   {
     title: "On-demand access",
-    href: "/#lookup",
-    action: "Look up a ZIP code",
+    href: "/forescore#lookup",
+    action: "Explore ForeScore",
     values: [
-      "Individual analysis and product exploration",
-      "Individual ZIP codes",
-      "Web-based lookup",
-      "Selected loan vintages",
-      "Default, prepayment and home value",
+      "Explore ForeScore for individual ZIP codes and origination vintages.",
+      "Individual ZIP lookup",
+      "Default and prepayment indices",
+      "Three analytical perspectives",
+      "Targeted mortgage analysis",
     ],
   },
   {
     title: "Enterprise data licensing",
-    href: "/contact",
-    action: "Talk to us",
+    href: "/forescore#specifications",
+    action: "Request sample data",
     values: [
-      "Institutional portfolios and proprietary risk models",
-      "Comprehensive licensed datasets",
+      "Access ForeScore datasets for institution-wide mortgage analysis.",
       "Bulk data delivery",
-      "Historical and prospective coverage",
-      "Comprehensive risk measures and supporting indicators",
+      "Default and prepayment datasets",
+      "Life of Loan, Historical and Prospective",
+      "Integration into existing institutional models",
     ],
   },
 ] as const;
 
-const measures = [
+const riskIndices = [
   {
     mark: "default" as const,
-    title: "Default risk",
-    body: "Anticipate geographic differences in mortgage default risk across markets and loan vintages.",
+    title: "Default Risk",
+    body: "Assess geographic differences in mortgage credit performance.",
   },
   {
     mark: "prepayment" as const,
-    title: "Prepayment risk",
-    body: "Forecast mortgage prepayment behavior and its implications for portfolio cash flows.",
+    title: "Prepayment Risk",
+    body: "Assess geographic differences in mortgage repayment behavior.",
+  },
+];
+
+const perspectives = [
+  {
+    index: "01",
+    title: "Life of Loan",
+    use: "Mortgage acquisitions",
+    body: "Evaluate geographic risk when acquiring mortgages and loan pools.",
   },
   {
-    mark: "value" as const,
-    title: "Home value outlook",
-    body: "Assess future collateral values and local housing market trajectories.",
+    index: "02",
+    title: "Historical",
+    use: "Model development",
+    body: "Incorporate historical geographic intelligence into existing analytical models.",
+  },
+  {
+    index: "03",
+    title: "Prospective",
+    use: "Portfolio risk management",
+    body: "Assess forward-looking risk across existing mortgage exposures.",
   },
 ];
 
@@ -83,6 +101,14 @@ const record = [
     title: "Mortgage risk intelligence",
     body: "Forward-looking geographic intelligence for institutional portfolios.",
   },
+];
+
+const [study, ...recentInsights] = insights;
+
+const evidence = [
+  { label: "Sample", value: "47,000 randomly sampled mortgage originations" },
+  { label: "Method", value: "25 groups by average credit score and ForeScore" },
+  { label: "Observed", value: "Realized defaults over the following seven years" },
 ];
 
 const scale = [
@@ -106,7 +132,7 @@ export default function Home() {
         <div className="mt-12 grid items-stretch gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
           <div>
             <p className="max-w-xl text-lg leading-8 text-muted lg:text-xl lg:leading-[1.6]">
-              ZIP-level default, prepayment and home-value forecasts for every loan —
+              ZIP-level default and prepayment indices for every loan —
               built on 35 years of mortgage research.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -211,6 +237,58 @@ export default function Home() {
             </p>
           </div>
           <DefaultMap />
+          <aside
+            aria-labelledby="evidence-heading"
+            className="mt-6 grid border border-line lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]"
+          >
+            <div className="theme-dark flex flex-col justify-between gap-10 p-7 sm:p-10">
+              <p className="eyebrow uppercase text-muted">Research-backed intelligence</p>
+              <div>
+                <p className="font-serif text-[6.5rem] leading-[0.85] tracking-[-0.02em] text-accent sm:text-[8.5rem]">
+                  5×
+                </p>
+                <p className="mt-5 max-w-[16rem] text-[11px] font-medium uppercase tracking-[0.16em]">
+                  Observed default risk differentiation
+                </p>
+              </div>
+            </div>
+            <div className="p-7 sm:p-10">
+              <h3
+                id="evidence-heading"
+                className="font-serif text-3xl leading-[1.15] tracking-tight text-balance sm:text-4xl"
+              >
+                Similar credit profiles. <span className="italic text-muted">Different mortgage outcomes.</span>
+              </h3>
+              <p className="mt-5 max-w-xl text-base leading-7 text-muted">
+                Research indicates that geographic differences can materially influence mortgage
+                default risk, even among borrowers within comparable credit-score groups.
+              </p>
+              <dl className="mt-8 grid gap-px border border-line bg-line sm:grid-cols-3">
+                {evidence.map((item) => (
+                  <div key={item.label} className="bg-background p-5">
+                    <dt className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                      {item.label}
+                    </dt>
+                    <dd className="mt-2 text-sm leading-6">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <Link
+                  href={`/insights/${study.slug}`}
+                  className="group/cta inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-sm font-medium underline decoration-line underline-offset-4 hover:decoration-foreground"
+                >
+                  Explore the research
+                  <span aria-hidden="true" className="transition-transform group-hover/cta:translate-x-1">
+                    →
+                  </span>
+                </Link>
+                <p className="max-w-xs text-xs leading-5 text-muted sm:text-right">
+                  Source: UFA, <cite className="not-italic">“{study.title}”</cite>
+                </p>
+              </div>
+            </div>
+          </aside>
         </div>
         <StateTicker />
       </section>
@@ -219,12 +297,10 @@ export default function Home() {
         <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
           <div className="grid items-end gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
             <div>
-              <p className="eyebrow uppercase text-muted">
-                What ForeScore delivers
-              </p>
+              <p className="eyebrow uppercase text-muted">ForeScore intelligence</p>
               <h2 className="mt-5 max-w-2xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
-                Three measures.
-                <span className="block italic text-muted">A more complete view of mortgage risk.</span>
+                Two risk indices.
+                <span className="block italic text-muted">Three analytical perspectives.</span>
               </h2>
             </div>
             <Link
@@ -237,19 +313,29 @@ export default function Home() {
               </span>
             </Link>
           </div>
-          <ol className="mt-16 grid gap-12 md:grid-cols-3 md:gap-6 lg:gap-8">
-            {measures.map((measure, index) => (
+
+          <ol className="mt-16 grid gap-10 md:grid-cols-2 md:gap-8">
+            {riskIndices.map((measure) => (
               <li key={measure.title} className="group flex flex-col">
                 <div className="overflow-hidden border border-line bg-[radial-gradient(120%_90%_at_80%_0%,#262626_0%,#0a0a0a_70%)] px-4 pb-3 pt-5 transition-colors duration-300 group-hover:border-foreground/40">
                   <MeasureMark kind={measure.mark} />
                 </div>
-                <div className="mt-7 flex items-baseline gap-4 border-t border-line pt-6">
-                  <span className="font-mono text-xs text-[#F5B544]">0{index + 1}</span>
-                  <h3 className="font-serif text-[1.75rem] leading-tight tracking-tight lg:text-[2rem]">
-                    {measure.title}
-                  </h3>
-                </div>
-                <p className="mt-3 max-w-sm pl-9 text-base leading-7 text-muted">{measure.body}</p>
+                <h3 className="mt-7 font-serif text-[1.75rem] leading-tight tracking-tight lg:text-[2rem]">
+                  {measure.title}
+                </h3>
+                <p className="mt-3 max-w-md text-base leading-7 text-muted">{measure.body}</p>
+              </li>
+            ))}
+          </ol>
+
+          <ol className="mt-16 grid gap-px border border-line bg-line md:grid-cols-3">
+            {perspectives.map((item) => (
+              <li key={item.title} className="bg-background p-7 sm:p-8">
+                <p className="font-mono text-xs text-accent">
+                  {item.index} · {item.title}
+                </p>
+                <h3 className="mt-5 font-serif text-2xl leading-tight">{item.use}</h3>
+                <p className="mt-3 text-base leading-7 text-muted">{item.body}</p>
               </li>
             ))}
           </ol>
@@ -338,6 +424,77 @@ export default function Home() {
               </footer>
             </blockquote>
           </figure>
+        </div>
+      </section>
+
+      <section id="insights" className="border-t border-line">
+        <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 sm:py-28 lg:py-40">
+          <p className="eyebrow uppercase text-muted">Insights</p>
+          <div className="mt-5 grid items-end gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
+            <h2 className="max-w-2xl font-serif text-4xl leading-[1.12] tracking-[0.004em] text-balance sm:text-5xl lg:text-[3.5rem]">
+              Market intelligence <span className="italic text-muted">on local mortgage risk.</span>
+            </h2>
+            <Link
+              href="/insights"
+              className="group/cta inline-flex h-12 items-center gap-3 self-start border border-foreground/40 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background lg:self-end"
+            >
+              All insights
+              <span aria-hidden="true" className="transition-transform group-hover/cta:translate-x-1">
+                →
+              </span>
+            </Link>
+          </div>
+
+          <div className="mt-14 grid gap-px border border-line bg-line lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)]">
+            <Link
+              href={`/insights/${study.slug}`}
+              className="group grid gap-8 bg-background p-7 sm:p-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-center"
+            >
+              <div className="overflow-hidden border border-line bg-white p-3">
+                <Image
+                  src={study.thumbnail.src}
+                  width={study.thumbnail.width}
+                  height={study.thumbnail.height}
+                  alt=""
+                  sizes="(min-width: 1024px) 320px, (min-width: 768px) 45vw, 100vw"
+                  className="aspect-[6/5] h-auto w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+              <div>
+                <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-accent">
+                  Featured · {study.kind}
+                </p>
+                <h3 className="mt-4 font-serif text-3xl leading-[1.15] tracking-tight text-balance">
+                  {study.title}
+                </h3>
+                <p className="mt-4 text-base leading-7 text-muted">{study.summary}</p>
+                <span className="mt-7 inline-flex h-11 items-center gap-2 bg-foreground px-5 text-sm font-medium text-background transition-colors group-hover:bg-foreground/80">
+                  Read the insight <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </Link>
+            <ul className="grid gap-px bg-line">
+              {recentInsights.slice(0, 2).map((entry) => (
+                <li key={entry.slug} className="bg-background">
+                  <Link
+                    href={`/insights/${entry.slug}`}
+                    className="group flex h-full flex-col p-7 transition-colors hover:bg-card sm:p-8"
+                  >
+                    <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                      {entry.kind}
+                    </p>
+                    <h3 className="mt-3 font-serif text-2xl leading-tight tracking-tight">{entry.title}</h3>
+                    <p className="mt-auto flex items-center justify-between pt-6 font-mono text-xs uppercase tracking-[0.08em] text-muted">
+                      <span>{[entry.date, `${entry.minutes} min read`].filter(Boolean).join(" · ")}</span>
+                      <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
+                        →
+                      </span>
+                    </p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -496,10 +653,10 @@ export default function Home() {
             </p>
           </div>
           <Link
-            href="/contact"
+            href="/forescore#specifications"
             className="inline-flex h-12 shrink-0 items-center bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-foreground/80"
           >
-            Request a Sample Analysis
+            Request Sample Data
           </Link>
         </div>
       </section>

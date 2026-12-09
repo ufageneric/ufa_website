@@ -1,0 +1,11 @@
+field,description,example
+zip_code,Geographic identifier (five-digit ZIP code). Join key.,90210
+origination_year,Mortgage origination year. Join key.,2007
+origination_month,Mortgage origination month (1-12). Join key.,1
+default_life_of_loan,Life-of-loan geographic default index relative to a baseline of 100%.,229
+default_historical,Historical geographic default index relative to a baseline of 100%.,232
+default_prospective,Prospective geographic default index relative to a baseline of 100%.,64
+prepayment_life_of_loan,Life-of-loan geographic prepayment index relative to a baseline of 100%.,53
+prepayment_historical,Historical geographic prepayment index relative to a baseline of 100%.,53
+prepayment_prospective,Prospective geographic prepayment index relative to a baseline of 100%.,32
+forecast_vintage,Applicable dataset release date or forecast vintage.,2026Q4

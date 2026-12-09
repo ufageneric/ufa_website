@@ -35,16 +35,16 @@ export const solutions: Solution[] = [
   {
     slug: "residential-credit",
     title: "Mortgage REITs & Credit Funds",
-    body: "Evaluate residential credit investments with greater visibility into future geographic risk.",
-    applications: ["Portfolio valuation", "Investment selection", "Concentration risk"],
-    value: "Investment selection and portfolio valuation",
+    body: "Supports acquisition analysis and portfolio risk assessment with geographic default and prepayment indices.",
+    applications: ["Acquisition analysis", "Portfolio risk", "Life of Loan · Prospective"],
+    value: "Investment selection and portfolio risk",
     eyebrow: "Residential credit intelligence",
     headline: ["See beyond the borrower.", "Invest with a clearer view of risk."],
     lead: [
       "Evaluate residential mortgage investments with forward-looking intelligence on local housing markets, default risk and prepayment behavior.",
-      "ForeScore complements existing investment models, bringing geographic precision to portfolio valuation and investment selection.",
+      "ForeScore complements existing investment models, bringing geographic precision to investment selection and portfolio risk assessment.",
     ],
-    cta: "Request a Portfolio Analysis",
+    cta: "Request sample data",
     hero: "portfolio",
     challenge: {
       eyebrow: "The investment challenge",
@@ -57,8 +57,8 @@ export const solutions: Solution[] = [
     },
     uses: [
       {
-        title: "Portfolio valuation",
-        body: "Incorporate geographic default, prepayment and collateral value intelligence into existing mortgage valuation frameworks.",
+        title: "Supports portfolio valuation",
+        body: "Incorporate geographic default and prepayment intelligence into existing mortgage valuation frameworks.",
       },
       {
         title: "Investment selection",
@@ -114,8 +114,8 @@ export const solutions: Solution[] = [
   {
     slug: "whole-loan-acquisitions",
     title: "Whole-Loan Buyers & Aggregators",
-    body: "Incorporate forward-looking location intelligence into loan acquisition and pricing decisions.",
-    applications: ["Due diligence", "Loan pricing", "Pool selection"],
+    body: "Informs geographic due diligence and loan-pool evaluation with life-of-loan ForeScore indices.",
+    applications: ["Geographic due diligence", "Loan-pool evaluation", "Life of Loan"],
     value: "Acquisition due diligence and loan pricing",
     eyebrow: "Whole-loan acquisition intelligence",
     headline: ["Know the market", "before you price the loan."],
@@ -123,14 +123,14 @@ export const solutions: Solution[] = [
       "Incorporate forward-looking geographic risk intelligence into residential mortgage acquisitions, due diligence and loan-pool pricing.",
       "Evaluate the local economic conditions behind the collateral before committing capital.",
     ],
-    cta: "Request a Loan-Pool Analysis",
+    cta: "Request sample data",
     hero: "loan-tape",
     challenge: {
       eyebrow: "The acquisition challenge",
       heading: "Borrower quality is only part of the acquisition decision.",
       body: [
         "Credit scores, loan-to-value ratios and underwriting characteristics provide essential borrower-level information. Future mortgage performance is also shaped by the local economies in which properties are located.",
-        "Loan tapes arrive with borrower and property fields already populated. Adding ZIP-level default, prepayment and home value indices turns the same tape into a view of the local markets behind each loan, before bids are submitted.",
+        "Loan tapes arrive with borrower and property fields already populated. Adding ZIP-level default and prepayment indices turns the same tape into a view of the local markets behind each loan, before bids are submitted.",
         "ForeScore helps acquisition teams evaluate these differences before loans enter their portfolios.",
       ],
     },
@@ -140,8 +140,8 @@ export const solutions: Solution[] = [
         body: "Identify geographic risk concentrations within prospective mortgage pools before purchase.",
       },
       {
-        title: "Loan pricing",
-        body: "Incorporate location-specific risk intelligence into existing default, prepayment and valuation assumptions.",
+        title: "Informs loan pricing",
+        body: "Informs loan pricing by adding location-specific default and prepayment indices to existing assumptions.",
       },
       {
         title: "Pool selection",
@@ -155,7 +155,7 @@ export const solutions: Solution[] = [
     practice: {
       heading: "What is hiding inside your next loan pool?",
       body: "The two pools appear comparable using traditional credit characteristics. ForeScore reveals a different geographic risk profile for further investigation.",
-      takeaway: "Toggle the measures to see how the pools differ across default, prepayment and collateral outlook. Each view points diligence toward the loans and markets that merit a closer look before pricing.",
+      takeaway: "Toggle the measures to see how the pools differ across default and prepayment. Each view points diligence toward the loans and markets that merit a closer look before pricing.",
       kind: "pool-toggle",
     },
     integration: {
@@ -196,8 +196,8 @@ export const solutions: Solution[] = [
   {
     slug: "banking",
     title: "Banks & Credit Unions",
-    body: "Enhance credit risk assessment and monitor emerging risks across mortgage portfolios.",
-    applications: ["CECL", "Stress testing", "Portfolio monitoring"],
+    body: "Provides inputs for model enhancement and portfolio monitoring across the lending footprint.",
+    applications: ["Model enhancement", "Portfolio monitoring", "Historical · Prospective"],
     value: "Expected losses and portfolio risk",
     eyebrow: "Bank portfolio intelligence",
     headline: ["Reserve for the markets you lend in.", "Monitor risk where it emerges."],
@@ -205,7 +205,7 @@ export const solutions: Solution[] = [
       "Bring forward-looking geographic intelligence to expected credit loss estimation, stress testing and residential mortgage portfolio monitoring.",
       "ForeScore adds a location dimension to the models your credit and finance teams already run, matched to every loan by ZIP code and origination date.",
     ],
-    cta: "Request a Portfolio Review",
+    cta: "Request sample data",
     hero: "bank-monitor",
     challenge: {
       eyebrow: "The reserving challenge",
@@ -213,7 +213,7 @@ export const solutions: Solution[] = [
       body: [
         "Expected credit loss frameworks ask institutions to estimate losses over the life of each loan. UFA research suggests that historical mortgage loss data may understate future credit risk as economic conditions change.",
         "Community and regional lenders often concentrate in a defined footprint, so local conditions carry outsized weight. A forward-looking view of those markets helps align reserves, stress scenarios and origination strategy with where risk is heading.",
-        "ForeScore gives credit and finance teams a forward-looking, location-specific view of default, prepayment and collateral risk for every market in the lending footprint.",
+        "ForeScore gives credit and finance teams a forward-looking, location-specific view of default and prepayment risk for every market in the lending footprint.",
       ],
     },
     uses: [
@@ -281,16 +281,16 @@ export const solutions: Solution[] = [
   {
     slug: "structured-finance",
     title: "Investment Banks & RMBS Platforms",
-    body: "Incorporate geographic mortgage risk into securitization and structured credit analysis.",
-    applications: ["RMBS valuation", "Structuring", "Cash-flow modeling"],
-    value: "Securitization and cash-flow modeling",
+    body: "Provides default and prepayment model inputs for structuring and collateral analysis.",
+    applications: ["Default and prepayment model inputs", "Structuring support", "All three perspectives"],
+    value: "Securitization and model inputs",
     eyebrow: "Structured finance intelligence",
     headline: ["Model the collateral.", "Then structure the deal."],
     lead: [
-      "Bring forward-looking geographic risk into RMBS structuring, collateral analysis and cash-flow modeling.",
+      "Provides default and prepayment inputs that complement RMBS structuring, collateral analysis and cash-flow modeling.",
       "ForeScore default and prepayment indices let structuring and analytics teams reflect the local markets behind every pool in the assumptions that drive each tranche.",
     ],
-    cta: "Request a Collateral Analysis",
+    cta: "Request sample data",
     hero: "cashflow",
     challenge: {
       eyebrow: "The structuring challenge",
@@ -304,10 +304,10 @@ export const solutions: Solution[] = [
     uses: [
       {
         title: "Collateral analysis",
-        body: "Profile geographic default, prepayment and home value risk across the collateral before a deal is structured.",
+        body: "Profile geographic default and prepayment risk across the collateral before a deal is structured.",
       },
       {
-        title: "Cash-flow modeling",
+        title: "Inputs for cash-flow modeling",
         body: "Incorporate location-specific default and prepayment indices into vector and scenario assumptions.",
       },
       {
@@ -315,7 +315,7 @@ export const solutions: Solution[] = [
         body: "Inform credit enhancement and tranche sizing discussions with a forward-looking view of collateral risk.",
       },
       {
-        title: "RMBS valuation",
+        title: "Supports RMBS valuation",
         body: "Compare secondary RMBS opportunities using standardized geographic risk measures for the underlying loans.",
       },
     ],
@@ -363,8 +363,8 @@ export const solutions: Solution[] = [
   {
     slug: "insurance-servicing",
     title: "Mortgage Insurers & Servicers",
-    body: "Identify emerging geographic risk and anticipate changes in mortgage performance.",
-    applications: ["Loss forecasting", "Exposure monitoring", "MSR analysis"],
+    body: "Informs geographic credit and prepayment exposure across insured and serviced portfolios.",
+    applications: ["Geographic credit exposure", "Prepayment exposure", "Historical · Prospective"],
     value: "Loss exposure and servicing economics",
     eyebrow: "Insurance & servicing intelligence",
     headline: ["Anticipate claims and runoff,", "market by market."],
@@ -372,7 +372,7 @@ export const solutions: Solution[] = [
       "Identify where mortgage default and prepayment risk are building across insured and serviced portfolios.",
       "ForeScore gives mortgage insurers a forward-looking view of loss exposure and gives servicers a location-specific view of prepayment and servicing economics.",
     ],
-    cta: "Request an Exposure Review",
+    cta: "Request sample data",
     hero: "exposure",
     challenge: {
       eyebrow: "The exposure challenge",
@@ -380,21 +380,21 @@ export const solutions: Solution[] = [
       body: [
         "Mortgage insurance losses depend on where defaults occur and how far collateral values move. Servicing values depend on how quickly loans prepay. Both are shaped by local employment, housing supply and home price cycles.",
         "Insurers carry exposure for the life of each policy, and servicers hold rights whose value depends on how long loans stay on the books. Both benefit from a view of local conditions that extends across the full 30-year horizon of the mortgage.",
-        "ForeScore measures default, prepayment and home value risk at the ZIP code level, helping insurers and servicers anticipate changes in performance across their portfolios.",
+        "ForeScore measures default and prepayment risk at the ZIP code level, helping insurers and servicers anticipate changes in performance across their portfolios.",
       ],
     },
     uses: [
       {
         title: "Loss forecasting",
-        body: "Incorporate geographic default and home value risk into claim frequency and severity assumptions.",
+        body: "Incorporate geographic default risk into claim frequency and severity assumptions.",
       },
       {
         title: "Exposure monitoring",
         body: "Track risk in force across local markets and identify concentrations in elevated-risk areas.",
       },
       {
-        title: "MSR valuation",
-        body: "Reflect location-specific prepayment behavior in mortgage servicing rights valuation and hedging analysis.",
+        title: "Inputs for MSR valuation",
+        body: "Provides inputs for MSR valuation and hedging analysis with location-specific prepayment indices.",
       },
       {
         title: "Portfolio strategy",
@@ -416,7 +416,7 @@ export const solutions: Solution[] = [
         },
         {
           title: "Integrate the indices",
-          body: "Add geographic default, prepayment and home value risk to loss forecasting and MSR models.",
+          body: "Add geographic default and prepayment risk to loss forecasting and MSR models.",
         },
         {
           title: "Monitor exposure",
@@ -451,8 +451,8 @@ export const solutions: Solution[] = [
   {
     slug: "ratings-regulatory",
     title: "Rating Agencies & Regulators",
-    body: "Access standardized, independent geographic mortgage risk intelligence.",
-    applications: ["Credit assessment", "Market surveillance", "Risk benchmarking"],
+    body: "Supports risk benchmarking and model development with independent geographic indices.",
+    applications: ["Risk benchmarking", "Model development", "Historical · Prospective"],
     value: "Independent risk benchmarking",
     eyebrow: "Independent risk benchmarking",
     headline: ["An independent benchmark", "for geographic mortgage risk."],
@@ -460,7 +460,7 @@ export const solutions: Solution[] = [
       "Access standardized, forward-looking measures of local mortgage risk for credit assessment, market surveillance and supervisory analysis.",
       "ForeScore has supported Fitch Ratings’ mortgage credit risk analytics since 2006, providing a consistent view of location risk across markets and loan vintages.",
     ],
-    cta: "Request a Benchmark Briefing",
+    cta: "Request sample data",
     hero: "benchmark",
     challenge: {
       eyebrow: "The benchmarking challenge",
@@ -468,7 +468,7 @@ export const solutions: Solution[] = [
       body: [
         "Rating agencies and supervisors evaluate mortgage exposures across issuers, institutions and regions. Consistent comparison requires a measure of local risk defined the same way everywhere.",
         "A consistent external measure also supports transparency. Analysts and examiners can reference the same index when comparing pools across issuers or institutions across regions, and track how geographic risk evolves over time.",
-        "ForeScore indexes default, prepayment and home value risk to a common base of 100 for every ZIP code and origination vintage, creating a standardized reference independent of any single lender’s data.",
+        "ForeScore indexes default and prepayment risk to a common base of 100 for every ZIP code and origination vintage, creating a standardized reference independent of any single lender’s data.",
       ],
     },
     uses: [

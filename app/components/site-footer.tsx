@@ -15,17 +15,26 @@ export function SiteFooter() {
             Office
           </p>
           <p className="mt-3">
-            555 East William Street, Suite 101
+            206 South Fifth Ave, Suite 195
             <br />
             Ann Arbor, MI 48104
           </p>
           <p className="mt-3">
-            <a className="hover:text-foreground" href="tel:+17349983314">
-              (734) 998-3314
+            <a className="hover:text-foreground" href="tel:+17349957172">
+              (734) 995-7172
             </a>
             <br />
             <a className="hover:text-foreground" href="mailto:info@ufanet.com">
               info@ufanet.com
+            </a>
+            <br />
+            <a
+              className="hover:text-foreground"
+              href="https://www.linkedin.com/in/dennis-capozza/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Dennis Capozza on LinkedIn ↗
             </a>
           </p>
         </div>

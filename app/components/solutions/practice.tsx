@@ -158,7 +158,7 @@ type Measure = "default" | "prepayment" | "value";
 const poolMeasures: Record<Measure, { label: string; index: [number, number]; share: string; values: [string, string] }> = {
   default: { label: "Default risk", index: [89, 132], share: "Exposure to elevated-risk ZIP codes", values: ["12%", "36%"] },
   prepayment: { label: "Prepayment risk", index: [105, 87], share: "Balance in fast-prepayment ZIP codes", values: ["31%", "14%"] },
-  value: { label: "Home value outlook", index: [104, 92], share: "Balance with a below-base value outlook", values: ["22%", "47%"] },
+  value: { label: "Prospective default", index: [104, 92], share: "Balance with a below-base prospective default index", values: ["22%", "47%"] },
 };
 
 function PoolToggle() {
