@@ -23,6 +23,10 @@ function readingFor(fips: string) {
   };
 }
 
+const stateOptions = Object.keys(stateDefaults)
+  .map((fips) => ({ fips, ...readingFor(fips) }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+
 export function DefaultMap() {
   const [activeFips, setActiveFips] = useState<string | null>(null);
   const [activeBand, setActiveBand] = useState<string | null>(null);
@@ -39,18 +43,43 @@ export function DefaultMap() {
 
   return (
     <figure className="mt-12 border border-line bg-card">
-      <div className="flex items-end justify-between gap-6 border-b border-line px-5 py-4 sm:px-6">
-        <div>
-          <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
-            {active?.band?.name ?? (active ? "Not scored" : "State")}
-          </p>
-          <p className="mt-1 font-serif text-2xl tracking-tight">
-            {active?.name ?? "Select a state"}
-          </p>
+      <div className="flex flex-col gap-4 border-b border-line px-5 py-4 sm:flex-row sm:items-end sm:justify-between sm:gap-6 sm:px-6">
+        <div className="flex items-end justify-between gap-6 sm:contents">
+          <div className="sm:order-1">
+            <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+              {active?.band?.name ?? (active ? "Not scored" : "State")}
+            </p>
+            <p className="mt-1 font-serif text-2xl tracking-tight" aria-live="polite">
+              {active?.name ?? "Select a state"}
+            </p>
+          </div>
+          {active?.index != null ? (
+            <p className="font-serif text-4xl leading-none tracking-tight sm:order-3 sm:text-5xl">{active.index}</p>
+          ) : null}
         </div>
-        {active?.index != null ? (
-          <p className="font-serif text-4xl leading-none tracking-tight sm:text-5xl">{active.index}</p>
-        ) : null}
+        <div className="relative sm:order-2 sm:ml-auto sm:w-64">
+          <select
+            aria-label="Choose a state"
+            value={activeFips ?? ""}
+            onChange={(event) => setActiveFips(event.target.value || null)}
+            className="h-11 w-full cursor-pointer appearance-none border border-line bg-background pl-3 pr-9 text-sm outline-none transition-colors hover:border-foreground focus-visible:border-foreground"
+          >
+            <option value="">Choose a state</option>
+            {stateOptions.map((option) => (
+              <option key={option.fips} value={option.fips}>
+                {option.name} · {option.index ?? "Not scored"}
+              </option>
+            ))}
+          </select>
+          <svg
+            viewBox="0 0 12 12"
+            className="pointer-events-none absolute right-3 top-1/2 h-3 w-3 -translate-y-1/2 text-muted"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M2 4l4 4 4-4" stroke="currentColor" strokeWidth="1.4" />
+          </svg>
+        </div>
       </div>
       <svg
         viewBox="0 0 960 600"
