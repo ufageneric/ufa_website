@@ -5,7 +5,18 @@ import { solutions } from "./data/solutions";
 import { absolute, isoDate } from "./site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["/", "/forescore", "/solutions", "/research", "/insights", "/about", "/contact"].map((path) => ({
+  const pages = [
+    "/",
+    "/forescore",
+    "/solutions",
+    "/research",
+    "/insights",
+    "/about",
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/disclosures",
+  ].map((path) => ({
     url: absolute(path),
     priority: path === "/" ? 1 : 0.8,
   }));
