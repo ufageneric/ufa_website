@@ -5,7 +5,16 @@ import { bandFor, bands } from "../data/bands";
 import { stateDefaults } from "../data/state-defaults";
 import { statePaths } from "../data/state-paths";
 
-const unscored = "#E8E8E8";
+const unscored = "#FFFFFF";
+
+const grays: Record<string, string> = {
+  "very-low": "#F2F2F2",
+  low: "#D8D8D8",
+  baseline: "#B4B4B4",
+  elevated: "#8A8A8A",
+  high: "#5C5C5C",
+  "very-high": "#2A2A2A",
+};
 
 function readingFor(fips: string) {
   const state = stateDefaults[fips];
@@ -90,14 +99,13 @@ export function DefaultMap() {
         <defs>
           <pattern id="unscored-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
             <rect width="7" height="7" fill={unscored} />
-            <path d="M0 7 L7 0" stroke="#C8C8C8" strokeWidth="1" />
+            <path d="M0 7 L7 0" stroke="#BDBDBD" strokeWidth="1" />
           </pattern>
         </defs>
         {statePaths.map((state) => {
           const reading = readingFor(state.fips);
-          const color = reading.band?.color ?? "url(#unscored-hatch)";
+          const color = (reading.band && grays[reading.band.id]) || "url(#unscored-hatch)";
           const dimmed = activeBand != null && reading.band?.id !== activeBand;
-          const selected = activeFips === state.fips;
           const label = reading.index == null
             ? `${reading.name}, not scored`
             : `${reading.name}, ForeScore default ${reading.index}, ${reading.band?.name}`;
@@ -107,9 +115,7 @@ export function DefaultMap() {
               d={state.d}
               fill={color}
               fillOpacity={dimmed ? 0.28 : 1}
-              stroke={selected ? "#000000" : "#BDBDBD"}
-              strokeWidth={selected ? 1.6 : 0.7}
-              vectorEffect="non-scaling-stroke"
+              stroke="none"
               className="cursor-pointer outline-none"
               tabIndex={0}
               role="button"
@@ -122,6 +128,32 @@ export function DefaultMap() {
             </path>
           );
         })}
+        {statePaths.map((state) => (
+          <path
+            key={`${state.fips}-border`}
+            d={state.d}
+            fill="none"
+            stroke="#FFFFFF"
+            strokeWidth="1.25"
+            vectorEffect="non-scaling-stroke"
+            pointerEvents="none"
+          />
+        ))}
+        {activeFips
+          ? statePaths
+              .filter((state) => state.fips === activeFips)
+              .map((state) => (
+                <path
+                  key={`${state.fips}-selected`}
+                  d={state.d}
+                  fill="none"
+                  stroke="#000000"
+                  strokeWidth="1.75"
+                  vectorEffect="non-scaling-stroke"
+                  pointerEvents="none"
+                />
+              ))
+          : null}
       </svg>
       <ul className="grid grid-cols-2 gap-x-4 gap-y-3 border-t border-line px-5 py-5 sm:grid-cols-3 sm:px-6 lg:grid-cols-6">
         {bands.map((band) => (
@@ -137,7 +169,7 @@ export function DefaultMap() {
             >
               <span
                 className="mt-0.5 h-3.5 w-3.5 shrink-0 border border-line"
-                style={{ backgroundColor: band.color }}
+                style={{ backgroundColor: grays[band.id] }}
               />
               <span>
                 <span className="block text-[11px] font-medium uppercase tracking-[0.12em]">
