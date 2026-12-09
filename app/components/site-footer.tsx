@@ -59,21 +59,18 @@ export function SiteFooter() {
             <Column title="Firm" links={firm} />
             <nav aria-label="Contact" className="sm:col-span-2 lg:col-span-1">
               <p className="text-[11px] font-medium uppercase tracking-[0.18em]">Contact</p>
-              <address className="mt-6 not-italic text-sm leading-7 text-muted">
-                <span className="block">
-                  206 South Fifth Ave, Suite 195
-                  <br />
-                  Ann Arbor, MI 48104
-                </span>
-                <span className="mt-6 flex flex-col gap-2">
-                  <a className="w-fit transition-colors hover:text-foreground" href="tel:+17349957172">
+              <ul className="mt-6 space-y-3 text-sm text-muted">
+                <li>
+                  <a className="transition-colors hover:text-foreground" href="tel:+17349957172">
                     +1 734 995 7172
                   </a>
-                  <a className="w-fit transition-colors hover:text-foreground" href="mailto:info@ufanet.com">
-                    info@ufanet.com
+                </li>
+                <li>
+                  <a className="transition-colors hover:text-foreground" href="mailto:forescore@ufanet.com">
+                    forescore@ufanet.com
                   </a>
-                </span>
-              </address>
+                </li>
+              </ul>
             </nav>
           </div>
         </div>

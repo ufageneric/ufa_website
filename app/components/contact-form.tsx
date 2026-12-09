@@ -19,10 +19,18 @@ const months = [
 ];
 
 const audiences = [
-  "Bank or credit union",
-  "Investor or MBS buyer",
-  "Acquirer",
-  "Regulator or rating agency",
+  "Mortgage REITs",
+  "Credit Funds (buy-side)",
+  "Whole-Loan Buyers",
+  "Aggregators",
+  "Banks",
+  "Credit Unions",
+  "Investment Banks",
+  "RMBS Platforms",
+  "Mortgage Insurers",
+  "Servicers",
+  "Rating Agencies",
+  "Regulators",
   "Other",
 ];
 
@@ -59,7 +67,7 @@ export function ContactForm() {
     ]
       .filter(Boolean)
       .join("\n");
-    return `mailto:info@ufanet.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    return `mailto:forescore@ufanet.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }, [audience, email, name, note, organization, origin]);
 
   function onSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -145,7 +153,7 @@ export function ContactForm() {
       ) : null}
       {sent ? (
         <p className="mt-4 text-sm leading-6 text-muted" role="status">
-          Your email app should open a note to info@ufanet.com. If it does not, send
+          Your email app should open a note to forescore@ufanet.com. If it does not, send
           the same details there directly.
         </p>
       ) : null}

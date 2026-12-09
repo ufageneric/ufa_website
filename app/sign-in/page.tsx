@@ -19,7 +19,7 @@ export default function SignInPage() {
             Know your collateral, <span className="italic">not just your borrower.</span>
           </h1>
           <p className="mt-10 text-sm text-background/60 lg:mt-0">
-            University Financial Associates · Ann Arbor
+            University Financial Associates
           </p>
         </aside>
         <div className="flex items-center px-5 py-16 sm:px-8 lg:px-16">
