@@ -144,8 +144,8 @@ export default function AboutPage() {
               Talk with the UFA team.
             </p>
             <p className="mt-6 text-base leading-8 text-muted">
-              <a className="hover:text-foreground" href="tel:+17349957172">
-                (734) 995-7172
+              <a className="hover:text-foreground" href="tel:+17349957271">
+                (734) 995-7271
               </a>
               <br />
               <a className="hover:text-foreground" href="mailto:forescore@ufanet.com">

@@ -73,7 +73,7 @@ export default function DisclosuresPage() {
           heading: "The license",
           body: [
             "Redistribution, attribution, permitted users, and the vintage you are entitled to receive are set in the license agreement. These disclosures describe the index. They do not replace that agreement.",
-            "Questions about a figure, a vintage, or a permitted use: forescore@ufanet.com, or University Financial Associates, 206 South Fifth Ave, Suite 195, Ann Arbor, MI 48104, +1 734 995 7172.",
+            "Questions about a figure, a vintage, or a permitted use: forescore@ufanet.com, or University Financial Associates, 206 South Fifth Ave, Suite 195, Ann Arbor, MI 48104, (734) 995-7271.",
           ],
         },
       ]}

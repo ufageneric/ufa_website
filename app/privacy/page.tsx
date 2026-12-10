@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         {
           heading: "Who we are",
           body: [
-            "University Financial Associates is located at 206 South Fifth Ave, Suite 195, Ann Arbor, MI 48104. Questions about this policy can be sent to forescore@ufanet.com or +1 734 995 7172.",
+            "University Financial Associates is located at 206 South Fifth Ave, Suite 195, Ann Arbor, MI 48104. Questions about this policy can be sent to forescore@ufanet.com or (734) 995-7271.",
           ],
         },
         {

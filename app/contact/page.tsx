@@ -35,8 +35,8 @@ export default function ContactPage() {
             <div>
               <dt className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">Phone</dt>
               <dd className="mt-1">
-                <a className="underline decoration-line underline-offset-4" href="tel:+17349957172">
-                  (734) 995-7172
+                <a className="underline decoration-line underline-offset-4" href="tel:+17349957271">
+                  (734) 995-7271
                 </a>
               </dd>
             </div>

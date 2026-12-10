@@ -61,8 +61,8 @@ export function SiteFooter() {
               <p className="text-[11px] font-medium uppercase tracking-[0.18em]">Contact</p>
               <ul className="mt-6 space-y-3 text-sm text-muted">
                 <li>
-                  <a className="transition-colors hover:text-foreground" href="tel:+17349957172">
-                    +1 734 995 7172
+                  <a className="transition-colors hover:text-foreground" href="tel:+17349957271">
+                    (734) 995-7271
                   </a>
                 </li>
                 <li>
