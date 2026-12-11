@@ -130,7 +130,12 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
             {solution.uses.map((use, index) => (
               <li key={use.title} className="border-t border-line pt-8">
                 <span className="font-mono text-xs text-accent">0{index + 1}</span>
-                <h3 className="mt-4 font-serif text-2xl leading-tight">{use.title}</h3>
+                {use.eyebrow ? (
+                  <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                    {use.eyebrow}
+                  </p>
+                ) : null}
+                <h3 className={`${use.eyebrow ? "mt-2" : "mt-4"} font-serif text-2xl leading-tight`}>{use.title}</h3>
                 <p className="mt-3 text-base leading-7 text-muted">{use.body}</p>
               </li>
             ))}

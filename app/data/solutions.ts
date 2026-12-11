@@ -3,6 +3,7 @@ export type PracticeKind =
   | "index-slider"
   | "pool-toggle"
   | "market-monitor"
+  | "cecl-stress"
   | "prepay-slider"
   | "book-toggle"
   | "state-benchmark";
@@ -21,7 +22,7 @@ export type Solution = {
   cta: string;
   hero: HeroKind;
   challenge: { eyebrow: string; heading: string; body: string[] };
-  uses: { title: string; body: string }[];
+  uses: { eyebrow?: string; title: string; body: string }[];
   practice: { heading: string; body: string; takeaway: string; kind: PracticeKind };
   integration: { heading: string; steps: { title: string; body: string }[] };
   evidence: { figure: string; finding: string; source: string; href: string };
@@ -196,8 +197,11 @@ export const solutions: Solution[] = [
   {
     slug: "banking",
     title: "Banks & Credit Unions",
-    body: "Provides inputs for model enhancement and portfolio monitoring across the lending footprint.",
-    applications: ["Model enhancement", "Portfolio monitoring", "Historical · Prospective"],
+    body: "Enhance CECL loss estimation, stress testing and portfolio monitoring with forward-looking geographic mortgage risk intelligence.",
+    applications: [
+      "CECL reserve modeling · CCAR stress testing · Concentration risk",
+      "Historical · Prospective",
+    ],
     value: "Expected losses and portfolio risk",
     eyebrow: "Bank portfolio intelligence",
     headline: ["Reserve for the markets you lend in.", "Monitor risk where it emerges."],
@@ -218,27 +222,31 @@ export const solutions: Solution[] = [
     },
     uses: [
       {
-        title: "Expected credit loss",
-        body: "Incorporate forward-looking geographic risk into life-of-loan loss estimates and qualitative adjustments.",
+        eyebrow: "Loss estimation",
+        title: "CECL reserve modeling",
+        body: "Incorporate forward-looking geographic default and prepayment intelligence into lifetime expected credit loss models and qualitative adjustments.",
       },
       {
-        title: "Stress testing",
-        body: "Evaluate how mortgage exposures in different local markets may respond to adverse housing and economic conditions.",
+        eyebrow: "Scenario analysis",
+        title: "CCAR & stress testing",
+        body: "Assess geographic mortgage risk under adverse economic scenarios and identify markets contributing disproportionately to stressed portfolio exposure.",
       },
       {
+        eyebrow: "Surveillance",
         title: "Portfolio monitoring",
-        body: "Track geographic risk across the residential book and identify markets where conditions are changing.",
+        body: "Track evolving geographic risk across residential mortgage holdings.",
       },
       {
+        eyebrow: "Exposure",
         title: "Concentration management",
-        body: "Measure exposure to elevated-risk markets within the lending footprint and inform origination strategy.",
+        body: "Identify exposure to correlated local economic and housing market risks.",
       },
     ],
     practice: {
-      heading: "Five markets. One residential book.",
-      body: "Sort an illustrative mortgage book by balance or by ForeScore index. Ranking by size and ranking by forward-looking risk produce different priorities for monitoring and reserving.",
-      takeaway: "Ranking by balance highlights where the book is largest. Ranking by ForeScore highlights where forward-looking risk is highest. Monitoring and qualitative adjustments benefit from seeing both.",
-      kind: "market-monitor",
+      heading: "The same book. A different loss estimate.",
+      body: "Apply an illustrative lifetime loss rate to five markets. Without geography, estimated losses follow balances. With ForeScore, each market’s default index scales the estimate. Switch to a severely adverse rate to see which markets drive stressed exposure.",
+      takeaway: "A reserve that follows balances and a reserve that follows geography are not the same reserve. The index changes both the lifetime loss estimate and which markets contribute to it.",
+      kind: "cecl-stress",
     },
     integration: {
       heading: "Built into the models you already run.",

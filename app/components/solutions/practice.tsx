@@ -277,6 +277,111 @@ function MarketMonitor() {
   );
 }
 
+const lossRates = {
+  baseline: 0.85,
+  adverse: 2.4,
+} as const;
+
+function formatMillions(value: number) {
+  return `$${value.toFixed(1)}M`;
+}
+
+function CeclStress() {
+  const [scenario, setScenario] = useState<keyof typeof lossRates>("baseline");
+  const rate = lossRates[scenario];
+  const rows = markets.map((market) => {
+    const uniform = (market.balance * rate) / 100;
+    const adjusted = uniform * (market.index / 100);
+    return { ...market, uniform, adjusted };
+  });
+  const uniformTotal = rows.reduce((sum, row) => sum + row.uniform, 0);
+  const adjustedTotal = rows.reduce((sum, row) => sum + row.adjusted, 0);
+  const ranked = [...rows].sort((a, b) => b.adjusted - a.adjusted);
+  const balance = markets.reduce((sum, market) => sum + market.balance, 0);
+
+  return (
+    <div>
+      <Segmented
+        label="Illustrative lifetime loss rate"
+        value={scenario}
+        onChange={setScenario}
+        options={[
+          { id: "baseline", label: "Baseline · 0.85%" },
+          { id: "adverse", label: "Severely adverse · 2.40%" },
+        ]}
+      />
+      <dl className="mt-6 grid border border-line sm:grid-cols-3">
+        <div className="px-5 py-5">
+          <dt className="text-[11px] uppercase tracking-[0.12em] text-muted">Losses follow balances</dt>
+          <dd className="mt-3 font-serif text-4xl leading-none">{formatMillions(uniformTotal)}</dd>
+          <dd className="mt-2 text-xs text-muted">{rate.toFixed(2)}% of ${balance.toLocaleString("en-US")}M</dd>
+        </div>
+        <div className="border-t border-line px-5 py-5 sm:border-l sm:border-t-0">
+          <dt className="text-[11px] uppercase tracking-[0.12em] text-muted">Losses follow ForeScore</dt>
+          <dd className="mt-3 font-serif text-4xl leading-none">{formatMillions(adjustedTotal)}</dd>
+          <dd className="mt-2 text-xs text-muted">Each market scaled by its default index</dd>
+        </div>
+        <div className="border-t border-line px-5 py-5 sm:border-l sm:border-t-0">
+          <dt className="text-[11px] uppercase tracking-[0.12em] text-muted">Difference</dt>
+          <dd className="mt-3 font-serif text-4xl leading-none">
+            {adjustedTotal >= uniformTotal ? "+" : ""}
+            {formatMillions(adjustedTotal - uniformTotal)}
+          </dd>
+          <dd className="mt-2 text-xs text-muted">
+            {(((adjustedTotal - uniformTotal) / uniformTotal) * 100).toFixed(1)}% versus a uniform rate
+          </dd>
+        </div>
+      </dl>
+      <div className="mt-6 overflow-x-auto border border-line">
+        <table className="w-full min-w-[46rem] border-collapse text-sm">
+          <caption className="sr-only">
+            Illustrative lifetime credit losses by market, with and without a geographic index
+          </caption>
+          <thead>
+            <tr className="text-[11px] uppercase tracking-[0.12em] text-muted">
+              <th scope="col" className="px-5 py-4 text-left font-normal">Market</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Balance</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Index</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Share of book</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Loss, no geography</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Loss with ForeScore</th>
+              <th scope="col" className="border-l border-line px-5 py-4 text-right font-normal">Share of losses</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ranked.map((market) => {
+              const band = bandFor(market.index / 100);
+              const bookShare = (market.balance / balance) * 100;
+              const lossShare = (market.adjusted / adjustedTotal) * 100;
+              return (
+                <tr key={market.name} className="border-t border-line">
+                  <th scope="row" className="px-5 py-4 text-left font-normal">{market.name}</th>
+                  <td className="border-l border-line px-5 py-4 text-right font-mono">${market.balance}M</td>
+                  <td className="border-l border-line px-5 py-4 text-right">
+                    <span className="inline-flex items-center justify-end gap-2.5 font-mono">
+                      <span className="h-2.5 w-2.5 border border-foreground/20" style={{ background: band.color }} />
+                      {market.index}
+                    </span>
+                  </td>
+                  <td className="border-l border-line px-5 py-4 text-right font-mono text-muted">{bookShare.toFixed(1)}%</td>
+                  <td className="border-l border-line px-5 py-4 text-right font-mono text-muted">{formatMillions(market.uniform)}</td>
+                  <td className="border-l border-line px-5 py-4 text-right font-mono">{formatMillions(market.adjusted)}</td>
+                  <td className="border-l border-line px-5 py-4 text-right font-mono">{lossShare.toFixed(1)}%</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <Note>
+        Illustrative only. Lifetime loss equals balance times the selected rate, then times the default
+        index divided by 100. The severely adverse rate is a demonstration input, not a published CCAR
+        path and not a CECL methodology. How an index enters a reserve model is the institution’s own work.
+      </Note>
+    </div>
+  );
+}
+
 function vector(index: number) {
   return Array.from({ length: 121 }, (_, month) => 9 * (index / 100) * (1 - Math.exp(-month / 14)) * (1 - month / 400));
 }
@@ -498,6 +603,7 @@ const demos: Record<PracticeKind, () => React.ReactNode> = {
   "index-slider": IndexSlider,
   "pool-toggle": PoolToggle,
   "market-monitor": MarketMonitor,
+  "cecl-stress": CeclStress,
   "prepay-slider": PrepaySlider,
   "book-toggle": BookToggle,
   "state-benchmark": StateBenchmark,

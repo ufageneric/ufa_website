@@ -76,6 +76,7 @@ const specifications = [
   ["Index baseline", "100%"],
   ["Forecast horizon", "Up to 30 years"],
   ["Update frequency", "Quarterly"],
+  ["Scenario availability", "Baseline and CCAR severely adverse scenarios"],
   ["Delivery", "On-demand lookup and enterprise bulk data"],
   ["Delivery formats", "CSV and related tabular formats"],
 ];

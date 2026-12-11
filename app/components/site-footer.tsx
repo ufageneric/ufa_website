@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SiteLogo } from "./site-logo";
 
 const product = [
   ["ForeScore", "/forescore"],
@@ -43,10 +44,9 @@ export function SiteFooter() {
       <div className="mx-auto max-w-[1120px] px-5 py-12 sm:px-8 sm:py-14">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
           <div className="max-w-sm">
-            <p className="font-serif text-[2rem] leading-none tracking-tight">UFA</p>
-            <p className="-mr-[0.46em] mt-5 text-[11px] font-medium uppercase tracking-[0.46em] text-muted">
-              ForeScore
-            </p>
+            <Link href="/" className="inline-block" aria-label="ForeScore home">
+              <SiteLogo variant="footer" />
+            </Link>
             <p className="mt-6 text-sm leading-7 text-muted">
               Forward-looking mortgage risk intelligence for institutional investors and financial
               institutions.

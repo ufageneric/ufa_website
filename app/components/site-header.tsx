@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { SiteLogo } from "./site-logo";
 
 const links = [
   { href: "/forescore", label: "ForeScore" },
@@ -28,14 +29,13 @@ export function SiteHeader() {
   return (
     <header className="theme-dark sticky top-0 z-40 border-b border-line">
       <div className="mx-auto flex h-[4.5rem] max-w-[1120px] items-center justify-between px-5 sm:px-8">
-        <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="font-serif text-[1.45rem] leading-none tracking-[-0.03em]">
-            UFA
-          </span>
-          <span className="hidden h-4 w-px bg-line sm:block" aria-hidden="true" />
-          <span className="hidden text-[11px] font-medium uppercase tracking-[0.18em] text-muted sm:block">
-            ForeScore
-          </span>
+        <Link
+          href="/"
+          className="flex items-center"
+          aria-label="ForeScore home"
+          onClick={() => setOpen(false)}
+        >
+          <SiteLogo variant="header" preload />
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
